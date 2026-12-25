@@ -16,6 +16,7 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#0b2a5b;display:flex;justi
 <header><b>A Arquitetura da Redenção</b><button onclick="baixar()">Baixar aplicativo</button></header>
 <main>
 <section id="inicio" class="on"><div class="hero"><img src="capa.jpg" alt="Capa azul de A Arquitetura da Redenção"><h1>A Arquitetura da Redenção</h1><p><b>Pastor André Luiz Ridrs</b></p><p>Graça que nivela. Amor que ancora. Comunhão que vence o isolamento.</p>
+<div class="card" style="border:2px solid #d4af37"><p><b>PRÉ-VENDA</b></p><h2>Pré-venda — A Arquitetura da Redenção</h2><p>Reserve o seu exemplar com calma. Livro + Guia de Estudos — 12 encontros.</p><p class="price">R$ 49,90</p><p>Pix R$ 49,90 · Cartão — todos os cartões nacionais, até 4x, taxas do cliente.</p><button onclick="show('comprar')">Reservar com Pix ou cartão</button><a class="btn" href="https://wa.me/5598987067536?text=Quero%20reservar%20na%20pr%C3%A9-venda%20A%20Arquitetura%20da%20Reden%C3%A7%C3%A3o%20R%24%2049%2C90" target="_blank">Reservar no WhatsApp</a></div>
 <div class="card"><h2>A Arquitetura da Redenção</h2><p>Livro + Guia de Estudos — 12 encontros</p><p class="price" id="preco">R$ 49,90</p><p><small>Preço do livro/aplicativo: R$ 49,90. Kit digital na Hotmart: R$ 29,90.</small></p>
 <a class="btn" href="https://pay.hotmart.com/K108993635O" target="_blank" rel="noopener">Comprar na Hotmart</a>
 <button onclick="show('comprar')">Comprar com Pix</button><button class="ghost" onclick="show('capitulos')">Ver capítulos</button>
@@ -28,7 +29,7 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#0b2a5b;display:flex;justi
 
 <section id="biblioteca"><h2>Minha biblioteca</h2><div class="card" id="bib"></div><div class="card"><h3>Progresso</h3><p id="prog"></p></div></section>
 
-<section id="comprar"><h2>Comprar</h2><div class="card"><h3>Pix — R$ 49,90 por livro</h3><p>A Arquitetura da Redenção: <b>R$ 49,90</b> · O Poder da Comunicação Hoje: <b>R$ 49,90</b></p><p>Copie o código, digite <b>R$ 49,90</b>, confira o recebedor <b>Andre Luis Ridrs da Paz e Silva</b> e envie o comprovante no WhatsApp.</p>
+<section id="comprar"><h2>Pré-venda e comprar</h2><p>Pré-venda: A Arquitetura da Redenção — R$ 49,90. O Poder da Comunicação Hoje — R$ 49,90.</p><div class="card"><h3>Pix — R$ 49,90 por livro</h3><p>A Arquitetura da Redenção: <b>R$ 49,90</b> · O Poder da Comunicação Hoje: <b>R$ 49,90</b></p><p>Copie o código, digite <b>R$ 49,90</b>, confira o recebedor <b>Andre Luis Ridrs da Paz e Silva</b> e envie o comprovante no WhatsApp.</p>
 <textarea id="pix" readonly></textarea><button onclick="copiarPix()">Copiar código Pix</button>
 <a class="btn" href="https://wa.me/5598987067536?text=Segue%20o%20comprovante%20do%20livro%20R%24%2049%2C90" target="_blank">Enviar comprovante</a></div>
 <div class="card"><h3>Cartão de crédito — todos os cartões nacionais</h3><p>Taxas por conta do cliente:</p><p>1x de R$ 52,52 — total R$ 52,52<br>2x de R$ 26,98 — total R$ 53,95<br>3x de R$ 18,40 — total R$ 55,20<br>4x de R$ 14,12 — total R$ 56,49</p>
