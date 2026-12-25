@@ -24,7 +24,7 @@ LinkedIn: https://br.linkedin.com/in/andre-ridrs-84211a216
 CRM interno: crm-pagina-de-venda-e-book (leads, robô, agenda, LGPD) — link público do Space aguardando ativação pelo André.
 
 4. PAGAMENTO — ESTADO REAL
-Fechamento pelo WhatsApp, 50% início e 50% entrega. Pix/cartão conforme combinado; cartão real depende de link/token Mercado Pago do proprietário. Nenhum link inventado.
+Fechamento pelo WhatsApp, 50% início e 50% entrega. Pix/cartão conforme combinado; cartão real depende de link de pagamento do proprietário. Nenhum link inventado.
 
 5. LINKS E CÓDIGO
 Site: https://ridrscomunicar.vercel.app
@@ -47,11 +47,11 @@ Pendente publicar nova versão na Vercel (pacote pronto, aguardando André).
 - Parceiros gráficas/editoras só com sim do André. UICLAP não abordar.
 
 
-PAGAMENTO MERCADO PAGO (integração aprovada por André em 2026-12-25)
+PAGAMENTO CARTÃO DE CRÉDITO — TODOS OS CARTÕES NACIONAIS (integração aprovada por André em 2026-12-25)
 Pix copia e cola dele aplicado na página; cliente paga pacote inteiro ou 50% de entrada (Essencial R$ 224,50; Completo R$ 449,50; Autor R$ 674,50), confere recebedor André Luiz Ridrs e envia comprovante no WhatsApp 98 98706-7536. Confirmação manual.
-Cartão Mercado Pago calculado até 4x, taxas do cliente (4,98% + parcelamento 2x 2,53%, 3x 4,62%, 4x 6,69%):
+Cartão de crédito — todos os cartões nacionais calculado até 4x, taxas do cliente (4,98% + parcelamento 2x 2,53%, 3x 4,62%, 4x 6,69%):
 Essencial R$ 449: 1x R$ 472,53; 2x R$ 242,73; 3x R$ 165,56; 4x R$ 127,08, total R$ 508,32.
 Completo R$ 899: 1x R$ 946,12; 2x R$ 486,00; 3x R$ 331,49; 4x R$ 254,44, total R$ 1.017,77.
 Autor R$ 1.349: 1x R$ 1.419,70; 2x R$ 729,27; 3x R$ 497,42; 4x R$ 381,81, total R$ 1.527,23.
-Cartão real ainda não ativo: ativa com link/token de produção Mercado Pago da conta recebedora, enviado no WhatsApp após fechamento. Nenhum link inventado.
+Cartão real ainda não ativo: ativa com link/token de produção cartão de crédito da conta recebedora, enviado no WhatsApp após fechamento. Nenhum link inventado.
 Publicação desta revisão aprovada por André; pacote pronto para publicar em https://ridrscomunicar.vercel.app

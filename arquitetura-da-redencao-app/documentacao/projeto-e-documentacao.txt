@@ -14,7 +14,7 @@ Kit Completo (livro + Guia de Estudos de 12 encontros): R$ 29,90.
 - Login do cliente: nome + WhatsApp + PIN de 6 numeros, sessao salva no aparelho.
 - Capitulos 1 a 12, amostra do Capitulo 1 em PDF, Guia de 12 encontros.
 - Minha biblioteca: favoritos, marcar lido e progresso.
-- Comprar: Hotmart, Pix copia e cola e cartao Mercado Pago calculado.
+- Comprar: Hotmart, Pix copia e cola e cartao cartão de crédito calculado.
 - WhatsApp: 98 98706-7536.
 - Painel do proprietario com PIN: leitores e pedidos locais, preco e codigo Pix editaveis.
 - Botao Baixar aplicativo sempre visivel, com instrucoes Android e iPhone.
@@ -27,8 +27,8 @@ Nao precisa baixar para usar: abre pelo link.
 4. PAGAMENTO - ESTADO REAL
 Hotmart (oficial): https://pay.hotmart.com/K108993635O
 Pix: codigo copia e cola do Andre ja aplicado no aplicativo. Cliente digita R$ 29,90, confere o recebedor Andre Luis Ridrs da Paz e Silva e envia o comprovante no WhatsApp 98 98706-7536. Confirmacao manual.
-Cartao Mercado Pago calculado, taxas do cliente: 1x R$ 31,47; 2x R$ 16,14 (total R$ 32,28); 3x R$ 11,00 (total R$ 32,99); 4x R$ 8,43 (total R$ 33,72).
-Cartao real ainda NAO ativo: falta link/token de producao Mercado Pago do proprietario. Nenhum link de cartao foi inventado.
+Cartao cartão de crédito calculado, taxas do cliente: 1x R$ 31,47; 2x R$ 16,14 (total R$ 32,28); 3x R$ 11,00 (total R$ 32,99); 4x R$ 8,43 (total R$ 33,72).
+Cartao real ainda NAO ativo: falta link/token de producao cartão de crédito do proprietario. Nenhum link de cartao foi inventado.
 
 5. LINKS E CODIGO
 GitHub: https://github.com/Andre-47/Projeto_git/tree/main/arquitetura-da-redencao-app
@@ -41,6 +41,6 @@ Apos publicar: cadastrar no Google Search Console, enviar sitemap e aguardar ind
 
 7. PENDENCIAS
 - Publicar na Vercel e conferir Android/iPhone.
-- Ativar cartao com link/token Mercado Pago de producao e testar pagamento pequeno com autorizacao.
+- Ativar cartao com link de pagamento de producao e testar pagamento pequeno com autorizacao.
 - Banco de dados/sincronizacao entre celulares ainda nao implantados: dados ficam no aparelho.
 - Search Console apos publicacao.
