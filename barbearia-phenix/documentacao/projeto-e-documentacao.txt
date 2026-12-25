@@ -28,7 +28,7 @@ iPhone: Safari, Compartilhar, Adicionar a Tela de Inicio, Adicionar.
 4. PAGAMENTO - ESTADO REAL
 Pix copia e cola temporario do Andre aplicado e testado funcionando em 24/12/2026. Cliente digita o valor exato do servico, confere o recebedor e manda comprovante no WhatsApp do Nelson. Trocar pelo Pix do Nelson no painel quando ele fornecer.
 Cartao calculado ate 4x, taxas do cliente: Corte 4x R$ 7,08 (total R$ 28,31); Barba 4x R$ 5,66 (total R$ 22,65); Combo 4x R$ 11,32 (total R$ 45,29).
-Cartao real ainda NAO ativo: falta Access Token de producao Mercado Pago da conta recebedora.
+Cartao real ainda NAO ativo: falta Access Token de producao cartão de crédito da conta recebedora.
 
 5. LINKS E CODIGO
 Site: https://barbearia-phenix.vercel.app

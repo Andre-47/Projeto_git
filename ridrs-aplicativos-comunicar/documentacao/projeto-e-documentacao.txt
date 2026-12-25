@@ -20,7 +20,7 @@ Botao Baixar aplicativo com instrucoes Android/iPhone. Pedidos pelo WhatsApp 98 
 
 4. PAGAMENTO - ESTADO REAL
 Venda fechada pelo WhatsApp. Pix R$ 690 ou cartao calculado com taxas do cliente.
-Cartao real depende de link/token Mercado Pago do proprietario; nao inventar link.
+Cartao real depende de link de pagamento do proprietario; nao inventar link.
 
 5. LINKS E CODIGO
 Site: https://ridrs-aplicativos.vercel.app
