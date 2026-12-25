@@ -1,0 +1,35 @@
+PROJETO E DOCUMENTACAO COMPLETA
+RIDRS APLICATIVOS COMUNICAR - SITE DE VENDAS
+
+Responsavel: Andre Luiz Ridrs
+Data: 25/12/2026
+
+1. O QUE E
+Site/aplicativo instalavel de vendas de aplicativos completos para empresa de uma pessoa, reutilizando o modelo da Barbearia Phenix: mudar nome, logo, precos e WhatsApp.
+Modelos: barbearia, salao, manicure e pedicure, clinica, contabilidade, loja, restaurante, igreja e outro negocio.
+Demonstracao real: Barbearia Phenix.
+
+2. OFERTA PUBLICADA
+De R$ 990 por R$ 690 no Pix, ou 10x de R$ 84,74 no cartao (total R$ 847,35), taxas das operadoras por conta do cliente.
+Manutencao: R$ 49,90/mes no Pix, todo dia 10: manter no ar, trocar precos/servicos, suporte no WhatsApp e ajustes pequenos.
+Funcoes anunciadas: login, agendamento, meus horarios, remarcar, cancelar, painel do proprietario, clientes, servicos, Pix, cartao, WhatsApp e baixar aplicativo.
+
+3. COMO BAIXAR E USAR
+Site: https://ridrs-aplicativos.vercel.app
+Botao Baixar aplicativo com instrucoes Android/iPhone. Pedidos pelo WhatsApp 98 98706-7536.
+
+4. PAGAMENTO - ESTADO REAL
+Venda fechada pelo WhatsApp. Pix R$ 690 ou cartao calculado com taxas do cliente.
+Cartao real depende de link/token Mercado Pago do proprietario; nao inventar link.
+
+5. LINKS E CODIGO
+Site: https://ridrs-aplicativos.vercel.app
+GitHub: https://github.com/Andre-47/Projeto_git/tree/main/ridrs-aplicativos-comunicar
+
+6. GOOGLE / SEO
+Propriedade verificada no Google Search Console em 24/12/2026; sitemap enviado e processado (1 pagina). Pagina detectada, indexacao ainda nao confirmada; solicitacao manual recusada por cota diaria. Agente semanal de SEO toda segunda confere e melhora. Sem promessa de posicao.
+
+7. PENDENCIAS
+- Confirmar indexacao no Google.
+- Banco de dados/sincronizacao entre celulares ainda nao implantados nos modelos: dados locais, confirmacao pelo WhatsApp.
+- Divulgacao dentro das regras: post publico so com sim do Andre; direct leve.

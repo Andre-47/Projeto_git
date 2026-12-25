@@ -1,0 +1,46 @@
+PROJETO E DOCUMENTACAO COMPLETA
+A ARQUITETURA DA REDENCAO - APLICATIVO DO LIVRO
+
+Responsavel: Andre Luiz Ridrs (Pastor Andre Luiz Ridrs)
+Data: 25/12/2026
+
+1. O QUE E
+Aplicativo web instalavel (PWA) do livro A Arquitetura da Redencao.
+Frase: Graca que nivela. Amor que ancora. Comunhao que vence o isolamento.
+Kit Completo (livro + Guia de Estudos de 12 encontros): R$ 29,90.
+
+2. FUNCOES
+- Inicio com capa azul, autor e oferta.
+- Login do cliente: nome + WhatsApp + PIN de 6 numeros, sessao salva no aparelho.
+- Capitulos 1 a 12, amostra do Capitulo 1 em PDF, Guia de 12 encontros.
+- Minha biblioteca: favoritos, marcar lido e progresso.
+- Comprar: Hotmart, Pix copia e cola e cartao Mercado Pago calculado.
+- WhatsApp: 98 98706-7536.
+- Painel do proprietario com PIN: leitores e pedidos locais, preco e codigo Pix editaveis.
+- Botao Baixar aplicativo sempre visivel, com instrucoes Android e iPhone.
+
+3. COMO BAIXAR E USAR
+Android: abrir o link no Chrome, Baixar aplicativo / Instalar.
+iPhone: abrir no Safari, Compartilhar, Adicionar a Tela de Inicio, Adicionar.
+Nao precisa baixar para usar: abre pelo link.
+
+4. PAGAMENTO - ESTADO REAL
+Hotmart (oficial): https://pay.hotmart.com/K108993635O
+Pix: codigo copia e cola do Andre ja aplicado no aplicativo. Cliente digita R$ 29,90, confere o recebedor Andre Luis Ridrs da Paz e Silva e envia o comprovante no WhatsApp 98 98706-7536. Confirmacao manual.
+Cartao Mercado Pago calculado, taxas do cliente: 1x R$ 31,47; 2x R$ 16,14 (total R$ 32,28); 3x R$ 11,00 (total R$ 32,99); 4x R$ 8,43 (total R$ 33,72).
+Cartao real ainda NAO ativo: falta link/token de producao Mercado Pago do proprietario. Nenhum link de cartao foi inventado.
+
+5. LINKS E CODIGO
+GitHub: https://github.com/Andre-47/Projeto_git/tree/main/arquitetura-da-redencao-app
+Publicacao Vercel: pendente de login/publicacao do proprietario (projeto arquitetura-da-redencao-app). Nao afirmar no ar antes de conferir.
+Pacote: arquitetura-app.zip
+
+6. GOOGLE / SEO
+Titulo, descricao, Open Graph, schema Book, robots.txt e sitemap.xml preparados.
+Apos publicar: cadastrar no Google Search Console, enviar sitemap e aguardar indexacao. Sem promessa de posicao.
+
+7. PENDENCIAS
+- Publicar na Vercel e conferir Android/iPhone.
+- Ativar cartao com link/token Mercado Pago de producao e testar pagamento pequeno com autorizacao.
+- Banco de dados/sincronizacao entre celulares ainda nao implantados: dados ficam no aparelho.
+- Search Console apos publicacao.

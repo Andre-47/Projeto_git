@@ -1,0 +1,46 @@
+PROJETO E DOCUMENTACAO COMPLETA
+BARBEARIA PHENIX - APLICATIVO DE AGENDAMENTO
+
+Responsavel: Andre Luiz Ridrs
+Cliente/proprietario: Nelson - Mestre Barbeiro e Proprietario
+Data: 25/12/2026
+
+1. O QUE E
+Aplicativo web instalavel (PWA) de agendamento da Barbearia Phenix.
+Endereco informado: Estrada da Vitoria, s/n - Monte Castelo.
+Horario: segunda a segunda, 9h as 19h.
+WhatsApp do Nelson: +55 98 8188-3279.
+
+2. FUNCOES
+- Login do cliente: nome + WhatsApp + PIN de 6 numeros.
+- Agendar por servico, dia e hora; Meus horarios; remarcar e cancelar.
+- Servicos: Corte Phenix R$ 25 (45 min); Barba Phenix R$ 20 (30 min); Combo Phenix R$ 40 (1h15).
+- Confirmacao, remarcar e cancelar avisam no WhatsApp do Nelson.
+- Painel do proprietario com PIN: agenda, concluir/cancelar, clientes, servicos/precos/duracoes e codigo Pix editaveis.
+- Botao Baixar aplicativo sempre visivel, Android e iPhone. Cartaz e QR Code no pacote.
+
+3. COMO BAIXAR E USAR
+Cliente: https://barbearia-phenix.vercel.app/#agendar
+Painel: https://barbearia-phenix.vercel.app/#painel
+Android: Chrome, Baixar aplicativo / Instalar.
+iPhone: Safari, Compartilhar, Adicionar a Tela de Inicio, Adicionar.
+
+4. PAGAMENTO - ESTADO REAL
+Pix copia e cola temporario do Andre aplicado e testado funcionando em 24/12/2026. Cliente digita o valor exato do servico, confere o recebedor e manda comprovante no WhatsApp do Nelson. Trocar pelo Pix do Nelson no painel quando ele fornecer.
+Cartao calculado ate 4x, taxas do cliente: Corte 4x R$ 7,08 (total R$ 28,31); Barba 4x R$ 5,66 (total R$ 22,65); Combo 4x R$ 11,32 (total R$ 45,29).
+Cartao real ainda NAO ativo: falta Access Token de producao Mercado Pago da conta recebedora.
+
+5. LINKS E CODIGO
+Site: https://barbearia-phenix.vercel.app
+GitHub: https://github.com/Andre-47/Projeto_git/tree/main/barbearia-phenix
+
+6. GOOGLE / SEO
+Titulo, descricao, Open Graph, schema HairSalon, robots.txt e sitemap.xml preparados.
+Pendente: enviar sitemap no Search Console e Perfil da Empresa/Maps com aprovacao. Indexacao nao afirmada sem conferencia.
+
+7. PENDENCIAS
+- Confirmar instalacao no iPhone, envio/resposta do Nelson e grafia Nelson/Nelso.
+- Confirmar servicos, precos, profissionais, cidade/UF e e-mail oficial.
+- Trocar Pix pelo do Nelson; ativar cartao com token/conta correta.
+- Banco de dados/sincronizacao entre celulares ainda nao implantados: dados ficam no aparelho; confirmacao real pelo WhatsApp do Nelson.
+- Play Store nao publicada.

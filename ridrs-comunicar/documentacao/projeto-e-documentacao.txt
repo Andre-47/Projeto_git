@@ -1,0 +1,35 @@
+PROJETO E DOCUMENTACAO COMPLETA
+RIDRS COMUNICAR - REVISAO E DIAGRAMACAO
+
+Responsavel: Andre Luiz Ridrs - Ridrs Comunicar, Producoes e Comunicacao
+Data: 25/12/2026
+
+1. O QUE E
+Site de vendas de revisao e diagramacao de livros e e-books, com analise gratuita de 3 paginas.
+Duas frentes da Ridrs no LinkedIn: 1) revisao/diagramacao; 2) acoes publicitarias (banco de vozes, locucao, spots, cantores e DJ).
+
+2. OFERTA PUBLICADA
+Promocao para quem quer qualidade e garantia de otimo servico.
+Essencial R$ 449; Completo R$ 899; Autor R$ 1.349.
+Analise gratuita de 3 paginas. Pagamento proposto: 50% para iniciar e 50% na entrega. Prazo medio 7 a 15 dias conforme paginas e estado do texto. Sem promessa de vendas.
+
+3. COMO USAR
+Site: https://ridrscomunicar.vercel.app
+WhatsApp: 98 98706-7536
+Analise gratuita: https://wa.me/5598987067536?text=Quero%20a%20an%C3%A1lise%20gratuita%20de%203%20p%C3%A1ginas%20do%20meu%20e-book
+LinkedIn: https://br.linkedin.com/in/andre-ridrs-84211a216
+
+4. PAGAMENTO - ESTADO REAL
+Fechamento pelo WhatsApp, 50% inicio e 50% entrega. Pix/cartao conforme combinado com o cliente; cartao real depende de link/token Mercado Pago do proprietario.
+
+5. LINKS E CODIGO
+Site: https://ridrscomunicar.vercel.app
+GitHub: https://github.com/Andre-47/Projeto_git/tree/main/ridrs-comunicar
+
+6. GOOGLE / SEO
+Propriedade verificada no Google Search Console em 23/12/2026; sitemap processado (1 pagina). Em 24/12/2026 constava rastreada mas nao indexada; solicitacao recusada por cota diaria. Nao remover arquivo de verificacao do Google. Sem promessa de posicao.
+
+7. PENDENCIAS
+- Confirmar indexacao no Google.
+- Aguardar respostas de autores/iniciantes abordados; avisar so contato real.
+- Parceiros graficas/editoras so com sim do Andre. UICLAP nao abordar.
