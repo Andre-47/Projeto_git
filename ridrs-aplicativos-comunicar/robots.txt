@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ridrs-aplicativos.vercel.app/sitemap.xml
