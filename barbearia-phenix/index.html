@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbearia Phênix — Corte, Barba e Agendamento com Nelson</title>
+<meta name="description" content="Barbearia Phênix, do Nelson: Corte Phênix R$ 25, Barba Phênix R$ 20 e Combo Phênix R$ 40. Agende pelo aplicativo, de segunda a segunda, das 9h às 19h, na Estrada da Vitória, s/n — Monte Castelo.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://barbearia-phenix.vercel.app/">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Phênix">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Barbearia Phênix">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://barbearia-phenix.vercel.app/">
+<meta property="og:title" content="Barbearia Phênix — Corte, Barba e Agendamento com Nelson">
+<meta property="og:description" content="Corte Phênix R$ 25, Barba Phênix R$ 20 e Combo Phênix R$ 40. Segunda a segunda, das 9h às 19h. Agende pelo aplicativo.">
+<meta property="og:image" content="https://barbearia-phenix.vercel.app/logo-phenix.png">
+<meta property="og:image:alt" content="Logo da Barbearia Phênix">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Barbearia Phênix — Corte, Barba e Agendamento com Nelson">
+<meta name="twitter:description" content="Corte Phênix R$ 25, Barba Phênix R$ 20 e Combo Phênix R$ 40. Segunda a segunda, das 9h às 19h.">
+<meta name="twitter:image" content="https://barbearia-phenix.vercel.app/logo-phenix.png">
+<meta name="twitter:image:alt" content="Logo da Barbearia Phênix">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Barbearia Phênix",
+  "url": "https://barbearia-phenix.vercel.app/",
+  "logo": "https://barbearia-phenix.vercel.app/logo-phenix.png",
+  "image": "https://barbearia-phenix.vercel.app/logo-phenix.png",
+  "description": "Barbearia do Nelson com corte, barba e combo com hora marcada, de segunda a segunda, das 9h às 19h.",
+  "telephone": "+55 98 8188-3279",
+  "priceRange": "R$ 20–R$ 40",
+  "currenciesAccepted": "BRL",
+  "paymentAccepted": "Pix, dinheiro",
+  "founder": {
+    "@type": "Person",
+    "name": "Nelson",
+    "jobTitle": "Mestre Barbeiro e Proprietário"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Estrada da Vitória, s/n — Monte Castelo"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "09:00",
+    "closes": "19:00"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "price": "25.00",
+      "priceCurrency": "BRL",
+      "itemOffered": {"@type": "Service", "name": "Corte Phênix"}
+    },
+    {
+      "@type": "Offer",
+      "price": "20.00",
+      "priceCurrency": "BRL",
+      "itemOffered": {"@type": "Service", "name": "Barba Phênix"}
+    },
+    {
+      "@type": "Offer",
+      "price": "40.00",
+      "priceCurrency": "BRL",
+      "itemOffered": {"@type": "Service", "name": "Combo Phênix"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#050505;--panel:#11100d;--panel2:#1a1812;--line:#2c2718;
+  --gold:#d4af37;--gold2:#f3d27a;--text:#f5efe0;--muted:#b9ae94;
+  --ok:#57d38c;--bad:#ff7a6b;--radius:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+img{max-width:100%}
+button{font:inherit;cursor:pointer}
+input,select,textarea{font:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+#splash{position:fixed;inset:0;background:#000;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:opacity .5s}
+#splash.sai{opacity:0;pointer-events:none}
+#splash img{width:min(62vw,300px);animation:flutua 2.2s ease-in-out infinite}
+#splash .nome{font-size:30px;font-weight:900;letter-spacing:.5px;white-space:nowrap}
+#splash .sub{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+header.topo{position:sticky;top:0;z-index:40;background:rgba(5,5,5,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topo-in{display:flex;align-items:center;gap:10px;padding:10px 0}
+.topo-in img{width:42px;height:42px;border-radius:10px}
+.topo-in .t-nome{font-weight:900;font-size:19px;white-space:nowrap}
+.topo-in .t-sub{color:var(--muted);font-size:12px;white-space:nowrap}
+.topo-in .espaco{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--gold);background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;font-weight:800;border-radius:999px;padding:13px 22px;text-decoration:none;font-size:16px;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--gold2)}
+.btn.pequeno{padding:9px 16px;font-size:14px}
+.btn.bloco{width:100%}
+.btn.baixar-frente{font-size:19px;padding:17px 30px;box-shadow:0 8px 28px rgba(212,175,55,.35)}
+#btn-instalar-topo,#btn-instalar-frente{display:inline-flex!important;visibility:visible!important;opacity:1!important}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.frente{text-align:center;padding:26px 0 8px}
+.frente img.logo{width:min(70vw,340px);animation:flutua 3s ease-in-out infinite;filter:drop-shadow(0 0 26px rgba(212,175,55,.35))}
+.frente h1{font-size:clamp(34px,8vw,56px);margin:6px 0 2px;font-weight:900;white-space:nowrap}
+.frente .dono{color:var(--gold2);font-weight:700;font-size:17px}
+.frente .frase{color:var(--muted);margin:8px auto 16px;max-width:520px}
+.selos{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 18px}
+.selo{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--muted)}
+.selo b{color:var(--text)}
+.acoes-frente{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.linha-ouro{height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px 0}
+h2.sec{font-size:26px;margin:0 0 4px;font-weight:900}
+p.sec-sub{color:var(--muted);margin:0 0 16px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.cartao{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative}
+.cartao.destaque{border-color:var(--gold)}
+.tag{position:absolute;top:-11px;right:16px;background:var(--gold);color:#1a1405;font-size:12px;font-weight:900;border-radius:999px;padding:3px 12px}
+.cartao h3{margin:0 0 4px;font-size:21px;white-space:nowrap}
+.cartao .desc{color:var(--muted);font-size:14px;margin:0 0 12px;min-height:38px}
+.preco{font-size:34px;font-weight:900;color:var(--gold2)}
+.preco small{font-size:14px;color:var(--muted);font-weight:600}
+.pag-linha{font-size:14px;color:var(--muted);margin-top:6px}
+.pag-linha b{color:var(--text)}
+.cartao .btn{margin-top:16px}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.passo{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.passo .num{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1405;font-weight:900;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.passo h3{margin:0 0 4px;font-size:17px}
+.passo p{margin:0;color:var(--muted);font-size:14px}
+.aviso{background:#171408;border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted);font-size:14px;margin:16px 0}
+.aviso b{color:var(--gold2)}
+.tela{display:none;padding:22px 0 10px}
+.tela.ativa{display:block;animation:entra .25s ease}
+@keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+label.rot{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.6px}
+.campo{width:100%;background:#0c0b08;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:14px;font-size:16px}
+.campo:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+textarea.campo{min-height:84px;resize:vertical}
+.opcoes{display:grid;gap:10px}
+.opcao{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:var(--text);width:100%}
+.opcao.sel{border-color:var(--gold);background:#1d1809}
+.opcao .o-nome{font-weight:800;white-space:nowrap}
+.opcao .o-det{color:var(--muted);font-size:13px}
+.opcao .o-preco{margin-left:auto;font-weight:900;color:var(--gold2);white-space:nowrap}
+.horarios{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.hora{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px 4px;font-weight:800}
+.hora.sel{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.hora:disabled{opacity:.32;text-decoration:line-through;cursor:not-allowed}
+.resumo{background:var(--panel);border:1px dashed var(--gold);border-radius:14px;padding:16px;margin:18px 0;font-size:15px;line-height:1.7}
+.resumo b{color:var(--gold2)}
+.erro{background:#2a0f0b;border:1px solid #6e2a20;color:#ffb4a6;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14px;display:none}
+.sucesso{background:#0c2417;border:1px solid #1f5c3a;color:#b9f2d2;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14px;display:none}
+.pix-caixa{text-align:center;background:#fff;border-radius:16px;padding:16px;margin:14px auto;max-width:340px}
+.pix-caixa img{width:100%;max-width:290px}
+.codigo-pix{word-break:break-all;background:#0c0b08;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;color:var(--muted)}
+.item-horario{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:12px}
+.item-horario h3{margin:0 0 4px;white-space:nowrap}
+.item-horario .det{color:var(--muted);font-size:14px;line-height:1.6}
+.estado{font-size:12px;font-weight:900;border-radius:999px;padding:3px 10px;vertical-align:middle}
+.estado.ativo{background:#123c24;color:var(--ok)}
+.estado.cancelado{background:#3c1712;color:var(--bad)}
+.estado.concluido{background:#2c2718;color:var(--gold2)}
+.item-acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.vazio{text-align:center;color:var(--muted);padding:34px 10px}
+.vazio img{width:120px;opacity:.85}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.rolagem-x{overflow-x:auto}
+nav.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(8,8,6,.97);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.barra .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav.barra button{background:none;border:0;color:var(--muted);padding:9px 2px 8px;font-size:12px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.barra button svg{width:23px;height:23px}
+nav.barra button.ativo{color:var(--gold2)}
+.folha-fundo{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:70;display:none}
+.folha-fundo.aberta{display:block}
+.folha{position:fixed;left:0;right:0;bottom:0;z-index:71;background:#14120c;border-top:2px solid var(--gold);border-radius:22px 22px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));max-width:640px;margin:0 auto;transform:translateY(105%);transition:transform .3s;max-height:88vh;overflow:auto}
+.folha.aberta{transform:none}
+.folha h3{margin:0 0 6px;font-size:21px}
+.folha p,.folha li{color:var(--muted);font-size:15px;line-height:1.6}
+.folha ol{padding-left:20px}
+.passos-iphone{list-style:none;padding:0;margin:14px 0}
+.passos-iphone li{display:flex;gap:14px;align-items:flex-start;background:#1d1a10;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;color:var(--text);font-size:18px;line-height:1.45}
+.passos-iphone .num{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#000;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
+.passos-iphone .icone{font-size:26px;line-height:1}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:24px 0 10px;text-align:center;color:var(--muted);font-size:14px}
+footer img{width:64px}
+footer .f-nome{color:var(--text);font-weight:900;font-size:17px}
+@media (max-width:520px){
+  .frente h1{white-space:normal}
+  .topo-in .t-sub{display:none}
+  .btn{padding:12px 18px}
+}
+</style>
+</head>
+<body>
+
+<div id="splash" aria-hidden="true">
+  <img src="logo-phenix.png" alt="">
+  <div class="nome">Barbearia Phênix</div>
+  <div class="sub">Corte · Barba · Estilo</div>
+</div>
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <img src="icon-192.png" alt="Logo da Barbearia Phênix">
+    <div>
+      <div class="t-nome">Barbearia Phênix</div>
+      <div class="t-sub" id="topo-sub">Nelson — Mestre Barbeiro</div>
+    </div>
+    <div class="espaco"></div>
+    <button class="btn pequeno" id="btn-instalar-topo" type="button">Baixar</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="tela" id="tela-inicio">
+    <div class="frente">
+      <img class="logo" src="logo-phenix.png" alt="Fênix dourada, logo da Barbearia Phênix">
+      <h1>Barbearia Phênix</h1>
+      <div class="dono" id="frente-dono">Nelson — Mestre Barbeiro &amp; Proprietário</div>
+      <p class="frase">Corte, barba e estilo com hora marcada. Agende em menos de um minuto, direto neste aplicativo.</p>
+      <div class="selos">
+        <span class="selo"><b>Segunda a segunda</b> · 9h às 19h</span>
+        <span class="selo" id="selo-endereco">Estrada da Vitória, s/n — Monte Castelo</span>
+        <span class="selo">Pix ou na barbearia</span>
+      </div>
+      <div class="acoes-frente">
+        <button class="btn" type="button" data-ir="agendar">Agendar horário</button>
+        <button class="btn baixar-frente" type="button" id="btn-instalar-frente">Baixar aplicativo</button>
+      </div>
+    </div>
+
+    <div class="linha-ouro"></div>
+    <h2 class="sec">Serviços e preços</h2>
+    <p class="sec-sub">Preço fechado, sem surpresa. No Pix ou na barbearia, valor exato do serviço.</p>
+    <div class="grade" id="grade-servicos"></div>
+    <div class="aviso">No <b>cartão em até 4x</b>, as taxas do cartão são do cliente e já estão somadas no total mostrado. A ativação do cartão está em andamento; por enquanto, pague com <b>Pix</b> ou <b>na barbearia</b>, no valor exato, sem taxa extra.</div>
+
+    <div class="linha-ouro"></div>
+    <h2 class="sec">Como funciona</h2>
+    <p class="sec-sub">Três passos e seu horário fica reservado.</p>
+    <div class="passos">
+      <div class="passo"><div class="num">1</div><h3>Escolha o serviço</h3><p>Corte Phênix, Barba Phênix ou Combo Phênix, com preço fechado.</p></div>
+      <div class="passo"><div class="num">2</div><h3>Marque dia e hora</h3><p>Segunda a segunda, das 9h às 19h. Entre com seu WhatsApp e PIN de 6 números.</p></div>
+      <div class="passo"><div class="num">3</div><h3>Confirme e pague</h3><p>O pedido chega pronto no WhatsApp do Nelson. Pague com Pix ou na barbearia.</p></div>
+    </div>
+
+    <div class="linha-ouro"></div>
+    <h2 class="sec">Cartão em até 4x</h2>
+    <p class="sec-sub">Cálculo com as taxas do cartão por conta do cliente.</p>
+    <div class="rolagem-x"><table id="tabela-cartao">
+      <thead><tr><th>Serviço</th><th>Pix / na barbearia</th><th>Cartão em 4x</th><th>Total no cartão</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+
+    <div class="linha-ouro"></div>
+    <h2 class="sec">Contato e endereço</h2>
+    <p class="sec-sub" id="contato-linha">Estrada da Vitória, s/n — Monte Castelo · Segunda a segunda, das 9h às 19h</p>
+    <div class="acoes-frente" style="justify-content:flex-start">
+      <a class="btn ghost" id="link-whats-contato" href="https://wa.me/559881883279" target="_blank" rel="noopener">WhatsApp do Nelson</a>
+      <button class="btn ghost" type="button" data-ir="painel">Painel do proprietário</button>
+    </div>
+  </section>
+
+  <section class="tela" id="tela-agendar">
+    <h2 class="sec">Agendar horário</h2>
+    <p class="sec-sub">Escolha serviço, dia e hora. O pedido confirmado vai ao WhatsApp do Nelson.</p>
+
+    <div id="caixa-login">
+      <div class="cartao">
+        <h3 style="white-space:normal">Entrar para agendar</h3>
+        <p class="desc">Use seu WhatsApp e crie um PIN de 6 números. Na próxima vez, é só entrar com os mesmos dados.</p>
+        <label class="rot" for="login-nome">Seu nome</label>
+        <input class="campo" id="login-nome" autocomplete="name" placeholder="Ex.: Carlos Silva">
+        <label class="rot" for="login-whats">Seu WhatsApp (com DDD)</label>
+        <input class="campo" id="login-whats" inputmode="tel" autocomplete="tel" placeholder="Ex.: 98 99999-9999">
+        <label class="rot" for="login-pin">PIN de 6 números</label>
+        <input class="campo" id="login-pin" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="••••••">
+        <div class="erro" id="login-erro"></div>
+        <button class="btn bloco" type="button" id="btn-login" style="margin-top:16px">Entrar / criar conta</button>
+        <p class="pag-linha">Seus dados ficam salvos neste celular, para você remarcar e cancelar quando precisar.</p>
+      </div>
+    </div>
+
+    <div id="caixa-agendamento" style="display:none">
+      <p class="sec-sub" id="ola-cliente"></p>
+      <label class="rot">1 · Serviço</label>
+      <div class="opcoes" id="opcoes-servico"></div>
+
+      <label class="rot" for="campo-dia">2 · Dia</label>
+      <input class="campo" type="date" id="campo-dia">
+
+      <label class="rot">3 · Hora</label>
+      <div class="horarios" id="grade-horas"></div>
+      <p class="pag-linha" id="nota-horas"></p>
+
+      <label class="rot">4 · Pagamento</label>
+      <div class="opcoes" id="opcoes-pagamento">
+        <button class="opcao" type="button" data-pag="pix"><span><span class="o-nome">Pagar com Pix</span><br><span class="o-det">QR Code e código copia e cola, valor exato</span></span><span class="o-preco" data-preco-pix></span></button>
+        <button class="opcao" type="button" data-pag="barbearia"><span><span class="o-nome">Pagar na barbearia</span><br><span class="o-det">No dia do atendimento, valor exato</span></span><span class="o-preco" data-preco-barbearia></span></button>
+        <button class="opcao" type="button" data-pag="cartao"><span><span class="o-nome">Cartão em até 4x</span><br><span class="o-det">Taxas do cartão por conta do cliente · ativação em andamento</span></span><span class="o-preco" data-preco-cartao></span></button>
+      </div>
+      <div id="caixa-parcelas" style="display:none">
+        <label class="rot">Parcelas no cartão</label>
+        <div class="horarios" id="grade-parcelas"></div>
+      </div>
+
+      <div class="resumo" id="resumo-agendamento"></div>
+      <div class="erro" id="agendar-erro"></div>
+      <button class="btn bloco" type="button" id="btn-confirmar">Confirmar horário</button>
+      <button class="btn ghost bloco" type="button" id="btn-sair" style="margin-top:10px">Sair da conta</button>
+    </div>
+
+    <div id="caixa-confirmado" style="display:none">
+      <div class="sucesso" id="confirmado-texto" style="display:block"></div>
+      <div id="confirmado-pix"></div>
+      <a class="btn bloco" id="btn-enviar-whats" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp do Nelson</a>
+      <button class="btn ghost bloco" type="button" data-ir="horarios" style="margin-top:10px">Ver meus horários</button>
+      <button class="btn ghost bloco" type="button" id="btn-novo-agendamento" style="margin-top:10px">Agendar outro horário</button>
+    </div>
+  </section>
+
+  <section class="tela" id="tela-horarios">
+    <h2 class="sec">Meus horários</h2>
+    <p class="sec-sub">Remarque ou cancele quando precisar. Avisos de mudança vão ao WhatsApp do Nelson.</p>
+    <div id="lista-meus-horarios"></div>
+    <div id="caixa-remarcar" style="display:none">
+      <div class="cartao">
+        <h3 style="white-space:normal" id="remarcar-titulo">Remarcar</h3>
+        <label class="rot" for="remarcar-dia">Novo dia</label>
+        <input class="campo" type="date" id="remarcar-dia">
+        <label class="rot">Nova hora</label>
+        <div class="horarios" id="remarcar-horas"></div>
+        <div class="erro" id="remarcar-erro"></div>
+        <button class="btn bloco" type="button" id="btn-remarcar-confirmar" style="margin-top:16px">Confirmar novo horário</button>
+        <button class="btn ghost bloco" type="button" id="btn-remarcar-voltar" style="margin-top:10px">Voltar</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="tela" id="tela-painel">
+    <h2 class="sec">Painel do proprietário</h2>
+    <p class="sec-sub">Área do Nelson: agenda do dia, clientes, serviços, Pix e configurações.</p>
+
+    <div id="painel-trancado">
+      <div class="cartao">
+        <h3 style="white-space:normal" id="painel-tranca-titulo">Digite o PIN do proprietário</h3>
+        <p class="desc" id="painel-tranca-desc">O painel é protegido por PIN de 6 números.</p>
+        <label class="rot" for="painel-pin">PIN do proprietário</label>
+        <input class="campo" id="painel-pin" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="••••••">
+        <div class="erro" id="painel-erro"></div>
+        <button class="btn bloco" type="button" id="btn-painel-entrar" style="margin-top:16px">Abrir painel</button>
+      </div>
+    </div>
+
+    <div id="painel-aberto" style="display:none">
+      <label class="rot" for="painel-dia">Agenda do dia</label>
+      <input class="campo" type="date" id="painel-dia">
+      <div id="painel-agenda" style="margin-top:14px"></div>
+
+      <div class="linha-ouro"></div>
+      <h2 class="sec">Clientes</h2>
+      <p class="sec-sub">Quem já entrou neste aparelho.</p>
+      <div id="painel-clientes"></div>
+
+      <div class="linha-ouro"></div>
+      <h2 class="sec">Serviços e preços</h2>
+      <p class="sec-sub">Altere nome, preço e duração. Vale na hora para novos agendamentos.</p>
+      <div id="painel-servicos"></div>
+      <button class="btn bloco" type="button" id="btn-salvar-servicos">Salvar serviços</button>
+
+      <div class="linha-ouro"></div>
+      <h2 class="sec">Código Pix</h2>
+      <p class="sec-sub">Cole aqui o código Pix copia e cola que vai receber. O QR Code muda junto.</p>
+      <textarea class="campo" id="painel-pix"></textarea>
+      <button class="btn bloco" type="button" id="btn-salvar-pix" style="margin-top:12px">Salvar código Pix</button>
+      <div id="painel-pix-qr"></div>
+
+      <div class="linha-ouro"></div>
+      <h2 class="sec">Configurações</h2>
+      <label class="rot" for="cfg-dono">Proprietário</label>
+      <input class="campo" id="cfg-dono">
+      <label class="rot" for="cfg-whats">WhatsApp que recebe os pedidos (com DDI e DDD)</label>
+      <input class="campo" id="cfg-whats" inputmode="tel">
+      <label class="rot" for="cfg-endereco">Endereço</label>
+      <input class="campo" id="cfg-endereco">
+      <label class="rot" for="cfg-abre">Abre às</label>
+      <input class="campo" type="time" id="cfg-abre">
+      <label class="rot" for="cfg-fecha">Fecha às</label>
+      <input class="campo" type="time" id="cfg-fecha">
+      <label class="rot" for="cfg-pin-novo">Novo PIN do proprietário (6 números, opcional)</label>
+      <input class="campo" id="cfg-pin-novo" inputmode="numeric" maxlength="6" placeholder="Deixe vazio para manter">
+      <div class="sucesso" id="painel-salvo"></div>
+      <button class="btn bloco" type="button" id="btn-salvar-config" style="margin-top:16px">Salvar configurações</button>
+      <button class="btn ghost bloco" type="button" id="btn-painel-sair" style="margin-top:10px">Fechar painel</button>
+      <p class="pag-linha" style="margin-top:14px">Os dados do painel ficam salvos neste celular. O pedido de cada cliente é confirmado pelo WhatsApp.</p>
+    </div>
+  </section>
+
+  <footer>
+    <img src="logo-phenix.png" alt="">
+    <div class="f-nome">Barbearia Phênix</div>
+    <div id="rodape-linha">Nelson — Mestre Barbeiro &amp; Proprietário · Estrada da Vitória, s/n — Monte Castelo</div>
+    <div>Segunda a segunda · 9h às 19h</div>
+  </footer>
+</main>
+
+<nav class="barra" aria-label="Navegação do aplicativo">
+  <div class="in">
+    <button type="button" data-ir="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Início</button>
+    <button type="button" data-ir="agendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar</button>
+    <button type="button" data-ir="horarios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Meus horários</button>
+    <button type="button" data-ir="painel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16M10 10v10"/></svg>Painel</button>
+  </div>
+</nav>
+
+<div class="folha-fundo" id="folha-fundo"></div>
+<div class="folha" id="folha-instalar" role="dialog" aria-modal="true" aria-label="Instalar aplicativo">
+  <h3>Baixar a Barbearia Phênix</h3>
+  <p>Deixe o aplicativo na tela inicial do celular, com ícone próprio, abrindo em tela cheia como os outros aplicativos.</p>
+  <p id="instalar-estado" style="color:var(--gold2);font-weight:700"></p>
+  <div id="instalar-android">
+    <p><b style="color:var(--gold2)">Android (Chrome)</b></p>
+    <ol>
+      <li>Toque em <b>Abrir no Chrome e baixar</b> aqui embaixo.</li>
+      <li>No Chrome, toque em <b>Baixar aplicativo</b>.</li>
+      <li>Confirme em <b>Instalar</b> / <b>Adicionar à tela inicial</b>.</li>
+    </ol>
+  </div>
+  <div id="instalar-iphone">
+    <p style="font-size:19px"><b style="color:var(--gold2)">No iPhone é assim, em 4 toques:</b></p>
+    <ol class="passos-iphone">
+      <li><span class="num">1</span><span>Abra este link no <b>Safari</b>.<br><small>Se você abriu pelo WhatsApp ou Instagram, toque em <b>Copiar link</b> aqui embaixo, abra o Safari e cole o link.</small></span></li>
+      <li><span class="num">2</span><span>Toque no botão <b>Compartilhar</b> <span class="icone">⬆️</span><br><small>É o quadrado com a seta para cima, embaixo na tela do Safari.</small></span></li>
+      <li><span class="num">3</span><span>Toque em <b>Adicionar à Tela de Início</b>.</span></li>
+      <li><span class="num">4</span><span>Toque em <b>Adicionar</b>.<br><small>Pronto: o ícone da Phênix fica na tela do iPhone, igual aos outros aplicativos.</small></span></li>
+    </ol>
+  </div>
+  <button class="btn bloco" type="button" id="btn-instalar-agora" style="display:none">Baixar agora</button>
+  <a class="btn bloco" id="btn-abrir-chrome" href="intent://barbearia-phenix.vercel.app/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fbarbearia-phenix.vercel.app;end" style="margin-top:10px">Abrir no Chrome e baixar</a>
+  <button class="btn ghost bloco" type="button" id="btn-copiar-link" style="margin-top:10px">Copiar link</button>
+  <p id="copiar-estado" style="text-align:center;color:var(--gold2);font-weight:700;min-height:22px"></p>
+  <button class="btn ghost bloco" type="button" id="btn-fechar-folha">Agora não</button>
+</div>
+
+<script>
+"use strict";
+var PIX_PADRAO = "00020101021126360014BR.GOV.BCB.PIX0114+55989870675365204000053039865802BR5925Andre Luis Ridrs da Paz e6009SAO PAULO62080504daqr630452BD";
+var PADRAO = {
+  dono: "Nelson",
+  whats: "559881883279",
+  endereco: "Estrada da Vitória, s/n — Monte Castelo",
+  abre: "09:00",
+  fecha: "19:00",
+  pix: PIX_PADRAO,
+  servicos: [
+    { id: "corte", nome: "Corte Phênix", desc: "Corte completo, do clássico ao degradê, com acabamento na navalha.", preco: 25, duracao: 45 },
+    { id: "barba", nome: "Barba Phênix", desc: "Barba desenhada, toalha quente e acabamento alinhado.", preco: 20, duracao: 30 },
+    { id: "combo", nome: "Combo Phênix", desc: "Corte completo + barba desenhada, no mesmo horário.", preco: 40, duracao: 75 }
+  ]
+};
+var TAXA_CARTAO = 0.0498;
+var TAXA_PARCELA = { 1: 0, 2: 0.0253, 3: 0.0462, 4: 0.0669 };
+var TOTAL_4X = { 25: 28.31, 20: 22.65, 40: 45.29 };
+
+function ler(chave, reserva) {
+  try { var v = localStorage.getItem(chave); return v ? JSON.parse(v) : reserva; }
+  catch (e) { return reserva; }
+}
+function gravar(chave, valor) {
+  try { localStorage.setItem(chave, JSON.stringify(valor)); } catch (e) {}
+}
+var cfg = ler("phenix_cfg", null);
+if (!cfg || !cfg.servicos) { cfg = JSON.parse(JSON.stringify(PADRAO)); gravar("phenix_cfg", cfg); }
+var clientes = ler("phenix_clientes", []);
+var agendamentos = ler("phenix_agendamentos", []);
+var sessao = ler("phenix_sessao", null);
+var pinDono = ler("phenix_pin_dono", null);
+
+function $(id) { return document.getElementById(id); }
+function dinheiro(v) { return "R$ " + v.toFixed(2).replace(".", ","); }
+function soDigitos(s) { return String(s || "").replace(/\D/g, ""); }
+function hojeISO() {
+  var d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function dataBonita(iso) {
+  var p = iso.split("-");
+  var d = new Date(+p[0], +p[1] - 1, +p[2]);
+  var dias = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
+  return dias[d.getDay()] + ", " + p[2] + "/" + p[1] + "/" + p[0];
+}
+function minutos(hhmm) { var p = hhmm.split(":"); return (+p[0]) * 60 + (+p[1]); }
+function hhmm(min) { return String(Math.floor(min / 60)).padStart(2, "0") + ":" + String(min % 60).padStart(2, "0"); }
+function servicoPorId(id) { return cfg.servicos.filter(function (s) { return s.id === id; })[0] || cfg.servicos[0]; }
+function totalCartao(preco, parcelas) {
+  if (parcelas === 4 && TOTAL_4X[preco]) return TOTAL_4X[preco];
+  var total = preco / (1 - TAXA_CARTAO - (TAXA_PARCELA[parcelas] || 0));
+  return Math.round(total * 100) / 100;
+}
+function mostrarErro(id, texto) {
+  var el = $(id);
+  if (!texto) { el.style.display = "none"; el.textContent = ""; return; }
+  el.textContent = texto; el.style.display = "block";
+}
+function escapar(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+var telas = ["inicio", "agendar", "horarios", "painel"];
+function irPara(tela) {
+  if (telas.indexOf(tela) < 0) tela = "inicio";
+  telas.forEach(function (t) { $("tela-" + t).classList.toggle("ativa", t === tela); });
+  document.querySelectorAll("nav.barra button").forEach(function (b) {
+    b.classList.toggle("ativo", b.getAttribute("data-ir") === tela);
+  });
+  if (location.hash !== "#" + tela) history.replaceState(null, "", "#" + tela);
+  window.scrollTo(0, 0);
+  if (tela === "horarios") desenharMeusHorarios();
+  if (tela === "agendar") desenharAgendamento();
+  if (tela === "painel") desenharPainel();
+}
+document.querySelectorAll("[data-ir]").forEach(function (b) {
+  b.addEventListener("click", function () { irPara(b.getAttribute("data-ir")); });
+});
+window.addEventListener("hashchange", function () { irPara(location.hash.replace("#", "")); });
+
+function desenharInicio() {
+  $("topo-sub").textContent = cfg.dono + " — Mestre Barbeiro";
+  $("frente-dono").textContent = cfg.dono + " — Mestre Barbeiro & Proprietário";
+  $("selo-endereco").textContent = cfg.endereco;
+  $("contato-linha").textContent = cfg.endereco + " · Segunda a segunda, das " + cfg.abre.replace(":00", "h") + " às " + cfg.fecha.replace(":00", "h");
+  $("rodape-linha").textContent = cfg.dono + " — Mestre Barbeiro & Proprietário · " + cfg.endereco;
+  $("link-whats-contato").href = "https://wa.me/" + soDigitos(cfg.whats);
+  $("grade-servicos").innerHTML = cfg.servicos.map(function (s, i) {
+    var total4 = totalCartao(s.preco, 4);
+    return '<div class="cartao' + (i === 2 ? " destaque" : "") + '">' +
+      (i === 2 ? '<span class="tag">Mais pedido</span>' : "") +
+      "<h3>" + escapar(s.nome) + "</h3>" +
+      '<p class="desc">' + escapar(s.desc || "") + "</p>" +
+      '<div class="preco">R$ ' + s.preco + " <small>" + (s.duracao >= 60 ? Math.floor(s.duracao / 60) + "h" + (s.duracao % 60 ? String(s.duracao % 60).padStart(2, "0") : "") : s.duracao + " minutos") + "</small></div>" +
+      '<div class="pag-linha">Pix ou na barbearia: <b>' + dinheiro(s.preco) + "</b></div>" +
+      '<div class="pag-linha">Cartão: <b>4x de ' + dinheiro(Math.round(total4 / 4 * 100) / 100) + "</b> (total " + dinheiro(total4) + " com taxas)</div>" +
+      '<button class="btn bloco" type="button" data-agendar-servico="' + s.id + '">Agendar ' + escapar(s.nome) + "</button></div>";
+  }).join("");
+  document.querySelectorAll("[data-agendar-servico]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      escolha.servico = b.getAttribute("data-agendar-servico");
+      irPara("agendar");
+    });
+  });
+  document.querySelector("#tabela-cartao tbody").innerHTML = cfg.servicos.map(function (s) {
+    var total4 = totalCartao(s.preco, 4);
+    return "<tr><td><b>" + escapar(s.nome) + "</b></td><td>" + dinheiro(s.preco) + "</td><td><b>4x de " +
+      dinheiro(Math.round(total4 / 4 * 100) / 100) + "</b></td><td>" + dinheiro(total4) + "</td></tr>";
+  }).join("");
+}
+
+function clienteAtual() {
+  if (!sessao) return null;
+  return clientes.filter(function (c) { return c.whats === sessao; })[0] || null;
+}
+$("btn-login").addEventListener("click", function () {
+  var nome = $("login-nome").value.trim();
+  var whats = soDigitos($("login-whats").value);
+  var pin = soDigitos($("login-pin").value);
+  if (whats.length === 11) whats = "55" + whats;
+  if (nome.length < 2) return mostrarErro("login-erro", "Escreva seu nome para continuar.");
+  if (whats.length < 12) return mostrarErro("login-erro", "Confira seu WhatsApp com DDD, por exemplo 98 99999-9999.");
+  if (pin.length !== 6) return mostrarErro("login-erro", "O PIN precisa ter exatamente 6 números.");
+  var existente = clientes.filter(function (c) { return c.whats === whats; })[0];
+  if (existente) {
+    if (existente.pin !== pin) return mostrarErro("login-erro", "PIN diferente do cadastrado para este WhatsApp. Confira e tente de novo.");
+    existente.nome = nome;
+  } else {
+    clientes.push({ nome: nome, whats: whats, pin: pin, criadoEm: new Date().toISOString() });
+  }
+  gravar("phenix_clientes", clientes);
+  sessao = whats; gravar("phenix_sessao", sessao);
+  mostrarErro("login-erro", "");
+  desenharAgendamento();
+});
+$("btn-sair").addEventListener("click", function () {
+  sessao = null; gravar("phenix_sessao", null);
+  desenharAgendamento();
+});
+
+var escolha = { servico: "combo", dia: hojeISO(), hora: null, pagamento: "pix", parcelas: 4 };
+function ocupado(dia, inicioMin, duracao, ignorarId) {
+  return agendamentos.some(function (a) {
+    if (a.dia !== dia || a.estado !== "ativo" || a.id === ignorarId) return false;
+    var ini = minutos(a.hora), fim = ini + a.duracao;
+    return inicioMin < fim && ini < inicioMin + duracao;
+  });
+}
+function gradeHorasHTML(dia, duracao, selecionada, ignorarId) {
+  var abre = minutos(cfg.abre), fecha = minutos(cfg.fecha);
+  var agora = new Date();
+  var minAgora = agora.getHours() * 60 + agora.getMinutes();
+  var html = "", livres = 0;
+  for (var m = abre; m + duracao <= fecha; m += 30) {
+    var passado = dia === hojeISO() && m <= minAgora;
+    var tomado = ocupado(dia, m, duracao, ignorarId);
+    var livre = !passado && !tomado;
+    if (livre) livres++;
+    html += '<button type="button" class="hora' + (selecionada === hhmm(m) ? " sel" : "") + '" data-hora="' + hhmm(m) + '"' +
+      (livre ? "" : " disabled") + ">" + hhmm(m) + "</button>";
+  }
+  return { html: html, livres: livres };
+}
+function desenharAgendamento() {
+  var cli = clienteAtual();
+  $("caixa-login").style.display = cli ? "none" : "block";
+  $("caixa-agendamento").style.display = cli ? "block" : "none";
+  $("caixa-confirmado").style.display = "none";
+  if (!cli) return;
+  $("ola-cliente").textContent = "Olá, " + cli.nome.split(" ")[0] + "! Escolha abaixo e confirme.";
+  var serv = servicoPorId(escolha.servico);
+  $("opcoes-servico").innerHTML = cfg.servicos.map(function (s) {
+    return '<button type="button" class="opcao' + (s.id === escolha.servico ? " sel" : "") + '" data-servico="' + s.id + '">' +
+      '<span><span class="o-nome">' + escapar(s.nome) + '</span><br><span class="o-det">' + s.duracao + ' minutos</span></span>' +
+      '<span class="o-preco">' + dinheiro(s.preco) + "</span></button>";
+  }).join("");
+  document.querySelectorAll("[data-servico]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      escolha.servico = b.getAttribute("data-servico");
+      escolha.hora = null;
+      desenharAgendamento();
+    });
+  });
+  var campoDia = $("campo-dia");
+  campoDia.min = hojeISO();
+  var limite = new Date(); limite.setDate(limite.getDate() + 60);
+  campoDia.max = limite.getFullYear() + "-" + String(limite.getMonth() + 1).padStart(2, "0") + "-" + String(limite.getDate()).padStart(2, "0");
+  if (!escolha.dia || escolha.dia < hojeISO()) escolha.dia = hojeISO();
+  campoDia.value = escolha.dia;
+  var grade = gradeHorasHTML(escolha.dia, serv.duracao, escolha.hora, null);
+  $("grade-horas").innerHTML = grade.html;
+  $("nota-horas").textContent = grade.livres
+    ? "Horários livres para " + serv.nome + " (" + serv.duracao + " minutos). Horário riscado já está tomado ou passou."
+    : "Sem horário livre neste dia para este serviço. Escolha outro dia.";
+  document.querySelectorAll("#grade-horas .hora:not(:disabled)").forEach(function (b) {
+    b.addEventListener("click", function () { escolha.hora = b.getAttribute("data-hora"); desenharAgendamento(); });
+  });
+  document.querySelectorAll("#opcoes-pagamento .opcao").forEach(function (b) {
+    b.classList.toggle("sel", b.getAttribute("data-pag") === escolha.pagamento);
+  });
+  document.querySelector("[data-preco-pix]").textContent = dinheiro(serv.preco);
+  document.querySelector("[data-preco-barbearia]").textContent = dinheiro(serv.preco);
+  var total4 = totalCartao(serv.preco, 4);
+  document.querySelector("[data-preco-cartao]").textContent = "4x " + dinheiro(Math.round(total4 / 4 * 100) / 100);
+  $("caixa-parcelas").style.display = escolha.pagamento === "cartao" ? "block" : "none";
+  $("grade-parcelas").innerHTML = [1, 2, 3, 4].map(function (n) {
+    var total = totalCartao(serv.preco, n);
+    return '<button type="button" class="hora' + (escolha.parcelas === n ? " sel" : "") + '" data-parcela="' + n + '">' +
+      n + "x<br><small>" + dinheiro(Math.round(total / n * 100) / 100) + "</small></button>";
+  }).join("");
+  document.querySelectorAll("[data-parcela]").forEach(function (b) {
+    b.addEventListener("click", function () { escolha.parcelas = +b.getAttribute("data-parcela"); desenharAgendamento(); });
+  });
+  desenharResumo();
+}
+document.querySelectorAll("#opcoes-pagamento .opcao").forEach(function (b) {
+  b.addEventListener("click", function () { escolha.pagamento = b.getAttribute("data-pag"); desenharAgendamento(); });
+});
+$("campo-dia").addEventListener("change", function () {
+  escolha.dia = $("campo-dia").value || hojeISO();
+  escolha.hora = null;
+  desenharAgendamento();
+});
+function textoPagamento(pag, parcelas, preco) {
+  if (pag === "pix") return "Pix de " + dinheiro(preco);
+  if (pag === "barbearia") return "Pagar na barbearia: " + dinheiro(preco);
+  var total = totalCartao(preco, parcelas);
+  return "Cartão em " + parcelas + "x de " + dinheiro(Math.round(total / parcelas * 100) / 100) +
+    " (total " + dinheiro(total) + " com taxas)";
+}
+function desenharResumo() {
+  var serv = servicoPorId(escolha.servico);
+  $("resumo-agendamento").innerHTML =
+    "<b>" + escapar(serv.nome) + "</b> · " + dinheiro(serv.preco) + " · " + serv.duracao + " minutos<br>" +
+    dataBonita(escolha.dia) + (escolha.hora ? " às <b>" + escolha.hora + "</b>" : " · <b>escolha a hora</b>") + "<br>" +
+    textoPagamento(escolha.pagamento, escolha.parcelas, serv.preco) +
+    (escolha.pagamento === "cartao" ? "<br>A ativação do cartão está em andamento; o " + escapar(cfg.dono) + " confirma pelo WhatsApp." : "");
+}
+function blocoPixHTML(preco) {
+  var ehPadrao = cfg.pix === PIX_PADRAO;
+  var src = ehPadrao ? "pix-qr.png" : "https://api.qrserver.com/v1/create-qr-code/?size=580x580&margin=8&data=" + encodeURIComponent(cfg.pix);
+  return '<div class="pix-caixa"><img src="' + src + '" alt="QR Code do Pix" onerror="this.style.display=\'none\'"></div>' +
+    '<p style="text-align:center">Aponte a câmera do banco para o QR Code ou copie o código.<br>Digite o valor exato: <b style="color:var(--gold2)">' + dinheiro(preco) + "</b></p>" +
+    '<div class="codigo-pix" id="codigo-pix-texto">' + escapar(cfg.pix) + "</div>" +
+    '<button class="btn bloco" type="button" id="btn-copiar-pix" style="margin-top:12px">Copiar código Pix</button>' +
+    '<p class="pag-linha" style="text-align:center">Confira o recebedor antes de confirmar e envie o comprovante no WhatsApp do ' + escapar(cfg.dono) + ".</p>";
+}
+function ligarCopiarPix() {
+  var b = $("btn-copiar-pix");
+  if (!b) return;
+  b.addEventListener("click", function () {
+    function feito() { b.textContent = "Código copiado!"; setTimeout(function () { b.textContent = "Copiar código Pix"; }, 2500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(cfg.pix).then(feito).catch(function () { selecionarCodigo(); feito(); });
+    } else { selecionarCodigo(); feito(); }
+  });
+  function selecionarCodigo() {
+    var el = $("codigo-pix-texto");
+    if (!el) return;
+    var faixa = document.createRange(); faixa.selectNodeContents(el);
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(faixa);
+    try { document.execCommand("copy"); } catch (e) {}
+  }
+}
+$("btn-confirmar").addEventListener("click", function () {
+  var cli = clienteAtual();
+  if (!cli) return;
+  var serv = servicoPorId(escolha.servico);
+  if (!escolha.hora) return mostrarErro("agendar-erro", "Escolha um horário livre para confirmar.");
+  if (ocupado(escolha.dia, minutos(escolha.hora), serv.duracao, null)) {
+    escolha.hora = null; desenharAgendamento();
+    return mostrarErro("agendar-erro", "Este horário acabou de ser tomado neste aparelho. Escolha outro.");
+  }
+  mostrarErro("agendar-erro", "");
+  var ag = {
+    id: "ag" + Date.now(),
+    cliente: cli.nome, whats: cli.whats,
+    servicoId: serv.id, servico: serv.nome, preco: serv.preco, duracao: serv.duracao,
+    dia: escolha.dia, hora: escolha.hora,
+    pagamento: escolha.pagamento, parcelas: escolha.parcelas,
+    estado: "ativo", criadoEm: new Date().toISOString()
+  };
+  agendamentos.push(ag);
+  gravar("phenix_agendamentos", agendamentos);
+  $("caixa-agendamento").style.display = "none";
+  $("caixa-confirmado").style.display = "block";
+  $("confirmado-texto").innerHTML = "<b>Horário reservado!</b> " + escapar(serv.nome) + " — " +
+    dataBonita(ag.dia) + " às " + ag.hora + ". " + textoPagamento(ag.pagamento, ag.parcelas, ag.preco) +
+    ". Toque abaixo para enviar o pedido ao WhatsApp do " + escapar(cfg.dono) + " e garantir seu horário.";
+  $("confirmado-pix").innerHTML = ag.pagamento === "pix" ? blocoPixHTML(ag.preco) : "";
+  ligarCopiarPix();
+  var msg = "Olá, " + cfg.dono + "! Sou " + cli.nome + " e agendei pelo aplicativo da Barbearia Phênix.\n" +
+    "Serviço: " + serv.nome + " (" + dinheiro(serv.preco) + ")\n" +
+    "Dia: " + dataBonita(ag.dia) + " às " + ag.hora + "\n" +
+    "Pagamento: " + textoPagamento(ag.pagamento, ag.parcelas, ag.preco) + "\n" +
+    "Meu WhatsApp: +" + cli.whats;
+  $("btn-enviar-whats").href = "https://wa.me/" + soDigitos(cfg.whats) + "?text=" + encodeURIComponent(msg);
+  window.scrollTo(0, 0);
+});
+$("btn-novo-agendamento").addEventListener("click", function () {
+  escolha.hora = null;
+  desenharAgendamento();
+});
+
+var remarcando = null, remarcarHora = null;
+function desenharMeusHorarios() {
+  $("caixa-remarcar").style.display = "none";
+  var cli = clienteAtual();
+  var caixa = $("lista-meus-horarios");
+  if (!cli) {
+    caixa.innerHTML = '<div class="vazio"><img src="logo-phenix.png" alt=""><p>Entre com seu WhatsApp e PIN para ver seus horários.</p>' +
+      '<button class="btn" type="button" onclick="irPara(\'agendar\')">Entrar</button></div>';
+    return;
+  }
+  var meus = agendamentos.filter(function (a) { return a.whats === cli.whats; })
+    .sort(function (a, b) { return (a.dia + a.hora) < (b.dia + b.hora) ? -1 : 1; });
+  if (!meus.length) {
+    caixa.innerHTML = '<div class="vazio"><img src="logo-phenix.png" alt=""><p>Você ainda não tem horário marcado.</p>' +
+      '<button class="btn" type="button" onclick="irPara(\'agendar\')">Agendar horário</button></div>';
+    return;
+  }
+  caixa.innerHTML = meus.map(function (a) {
+    var rotulo = a.estado === "ativo" ? "Reservado" : a.estado === "cancelado" ? "Cancelado" : "Concluído";
+    var acoes = "";
+    if (a.estado === "ativo") {
+      acoes = '<div class="item-acoes">' +
+        '<button class="btn pequeno" type="button" data-remarcar="' + a.id + '">Remarcar</button>' +
+        '<button class="btn ghost pequeno" type="button" data-cancelar="' + a.id + '">Cancelar</button>' +
+        (a.pagamento === "pix" ? '<button class="btn ghost pequeno" type="button" data-pix-de="' + a.id + '">Pagar com Pix</button>' : "") +
+        "</div><div id=\"pix-" + a.id + '"></div>';
+    }
+    return '<div class="item-horario"><h3>' + escapar(a.servico) +
+      ' <span class="estado ' + a.estado + '">' + rotulo + "</span></h3>" +
+      '<div class="det">' + dataBonita(a.dia) + " às <b>" + a.hora + "</b> · " + a.duracao + " minutos<br>" +
+      textoPagamento(a.pagamento, a.parcelas, a.preco) + "</div>" + acoes + "</div>";
+  }).join("");
+  caixa.querySelectorAll("[data-cancelar]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var a = agendamentos.filter(function (x) { return x.id === b.getAttribute("data-cancelar"); })[0];
+      if (!a || !confirm("Cancelar " + a.servico + " de " + dataBonita(a.dia) + " às " + a.hora + "?")) return;
+      a.estado = "cancelado";
+      gravar("phenix_agendamentos", agendamentos);
+      desenharMeusHorarios();
+      var msg = "Olá, " + cfg.dono + "! Sou " + a.cliente + " e cancelei meu horário pelo aplicativo: " +
+        a.servico + ", " + dataBonita(a.dia) + " às " + a.hora + ".";
+      window.open("https://wa.me/" + soDigitos(cfg.whats) + "?text=" + encodeURIComponent(msg), "_blank");
+    });
+  });
+  caixa.querySelectorAll("[data-remarcar]").forEach(function (b) {
+    b.addEventListener("click", function () { abrirRemarcar(b.getAttribute("data-remarcar")); });
+  });
+  caixa.querySelectorAll("[data-pix-de]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var a = agendamentos.filter(function (x) { return x.id === b.getAttribute("data-pix-de"); })[0];
+      var alvo = $("pix-" + a.id);
+      alvo.innerHTML = alvo.innerHTML ? "" : blocoPixHTML(a.preco);
+      ligarCopiarPix();
+    });
+  });
+}
+function abrirRemarcar(id) {
+  remarcando = agendamentos.filter(function (a) { return a.id === id; })[0];
+  if (!remarcando) return;
+  remarcarHora = null;
+  $("lista-meus-horarios").style.display = "none";
+  $("caixa-remarcar").style.display = "block";
+  $("remarcar-titulo").textContent = "Remarcar " + remarcando.servico;
+  var campo = $("remarcar-dia");
+  campo.min = hojeISO();
+  campo.value = remarcando.dia >= hojeISO() ? remarcando.dia : hojeISO();
+  desenharRemarcarHoras();
+  window.scrollTo(0, 0);
+}
+function desenharRemarcarHoras() {
+  var grade = gradeHorasHTML($("remarcar-dia").value, remarcando.duracao, remarcarHora, remarcando.id);
+  $("remarcar-horas").innerHTML = grade.html;
+  document.querySelectorAll("#remarcar-horas .hora:not(:disabled)").forEach(function (b) {
+    b.addEventListener("click", function () { remarcarHora = b.getAttribute("data-hora"); desenharRemarcarHoras(); });
+  });
+}
+$("remarcar-dia").addEventListener("change", function () { remarcarHora = null; desenharRemarcarHoras(); });
+$("btn-remarcar-voltar").addEventListener("click", function () {
+  $("lista-meus-horarios").style.display = "block";
+  desenharMeusHorarios();
+});
+$("btn-remarcar-confirmar").addEventListener("click", function () {
+  if (!remarcando) return;
+  var novoDia = $("remarcar-dia").value;
+  if (!remarcarHora) return mostrarErro("remarcar-erro", "Escolha a nova hora.");
+  if (ocupado(novoDia, minutos(remarcarHora), remarcando.duracao, remarcando.id)) {
+    return mostrarErro("remarcar-erro", "Este horário está tomado neste aparelho. Escolha outro.");
+  }
+  mostrarErro("remarcar-erro", "");
+  var antigo = dataBonita(remarcando.dia) + " às " + remarcando.hora;
+  remarcando.dia = novoDia;
+  remarcando.hora = remarcarHora;
+  gravar("phenix_agendamentos", agendamentos);
+  var msg = "Olá, " + cfg.dono + "! Sou " + remarcando.cliente + " e remarquei pelo aplicativo: " +
+    remarcando.servico + " de " + antigo + " para " + dataBonita(novoDia) + " às " + remarcarHora + ".";
+  $("lista-meus-horarios").style.display = "block";
+  desenharMeusHorarios();
+  window.open("https://wa.me/" + soDigitos(cfg.whats) + "?text=" + encodeURIComponent(msg), "_blank");
+});
+
+var painelAberto = false;
+function desenharPainel() {
+  $("painel-trancado").style.display = painelAberto ? "none" : "block";
+  $("painel-aberto").style.display = painelAberto ? "block" : "none";
+  if (!pinDono) {
+    $("painel-tranca-titulo").textContent = "Crie o PIN do proprietário";
+    $("painel-tranca-desc").textContent = "Primeiro acesso: crie um PIN de 6 números para proteger o painel neste celular.";
+  } else {
+    $("painel-tranca-titulo").textContent = "Digite o PIN do proprietário";
+    $("painel-tranca-desc").textContent = "O painel é protegido por PIN de 6 números.";
+  }
+  if (!painelAberto) return;
+  if (!$("painel-dia").value) $("painel-dia").value = hojeISO();
+  desenharAgendaPainel();
+  desenharClientesPainel();
+  desenharServicosPainel();
+  $("painel-pix").value = cfg.pix;
+  $("painel-pix-qr").innerHTML = blocoPixHTML(cfg.servicos[0].preco);
+  ligarCopiarPix();
+  $("cfg-dono").value = cfg.dono;
+  $("cfg-whats").value = cfg.whats;
+  $("cfg-endereco").value = cfg.endereco;
+  $("cfg-abre").value = cfg.abre;
+  $("cfg-fecha").value = cfg.fecha;
+}
+$("btn-painel-entrar").addEventListener("click", function () {
+  var pin = soDigitos($("painel-pin").value);
+  if (pin.length !== 6) return mostrarErro("painel-erro", "O PIN precisa ter exatamente 6 números.");
+  if (!pinDono) {
+    pinDono = pin; gravar("phenix_pin_dono", pinDono);
+  } else if (pin !== pinDono) {
+    return mostrarErro("painel-erro", "PIN incorreto. Confira e tente de novo.");
+  }
+  mostrarErro("painel-erro", "");
+  $("painel-pin").value = "";
+  painelAberto = true;
+  desenharPainel();
+});
+$("btn-painel-sair").addEventListener("click", function () { painelAberto = false; desenharPainel(); });
+$("painel-dia").addEventListener("change", desenharAgendaPainel);
+function desenharAgendaPainel() {
+  var dia = $("painel-dia").value || hojeISO();
+  var doDia = agendamentos.filter(function (a) { return a.dia === dia; })
+    .sort(function (a, b) { return a.hora < b.hora ? -1 : 1; });
+  if (!doDia.length) {
+    $("painel-agenda").innerHTML = '<div class="vazio"><p>Nenhum horário marcado em ' + dataBonita(dia) + " neste aparelho.</p></div>";
+    return;
+  }
+  $("painel-agenda").innerHTML = doDia.map(function (a) {
+    var rotulo = a.estado === "ativo" ? "Reservado" : a.estado === "cancelado" ? "Cancelado" : "Concluído";
+    var acoes = a.estado === "ativo"
+      ? '<div class="item-acoes"><button class="btn pequeno" type="button" data-concluir="' + a.id + '">Concluir</button>' +
+        '<button class="btn ghost pequeno" type="button" data-painel-cancelar="' + a.id + '">Cancelar</button>' +
+        '<a class="btn ghost pequeno" target="_blank" rel="noopener" href="https://wa.me/' + a.whats + '">WhatsApp do cliente</a></div>'
+      : "";
+    return '<div class="item-horario"><h3>' + a.hora + " · " + escapar(a.servico) +
+      ' <span class="estado ' + a.estado + '">' + rotulo + "</span></h3>" +
+      '<div class="det">' + escapar(a.cliente) + " · +" + a.whats + "<br>" +
+      textoPagamento(a.pagamento, a.parcelas, a.preco) + "</div>" + acoes + "</div>";
+  }).join("");
+  document.querySelectorAll("[data-concluir]").forEach(function (b) {
+    b.addEventListener("click", function () { mudarEstado(b.getAttribute("data-concluir"), "concluido"); });
+  });
+  document.querySelectorAll("[data-painel-cancelar]").forEach(function (b) {
+    b.addEventListener("click", function () { mudarEstado(b.getAttribute("data-painel-cancelar"), "cancelado"); });
+  });
+  function mudarEstado(id, estado) {
+    var a = agendamentos.filter(function (x) { return x.id === id; })[0];
+    if (!a) return;
+    a.estado = estado;
+    gravar("phenix_agendamentos", agendamentos);
+    desenharAgendaPainel();
+  }
+}
+function desenharClientesPainel() {
+  if (!clientes.length) {
+    $("painel-clientes").innerHTML = '<div class="vazio"><p>Nenhum cliente cadastrado neste aparelho ainda.</p></div>';
+    return;
+  }
+  $("painel-clientes").innerHTML = clientes.map(function (c) {
+    var total = agendamentos.filter(function (a) { return a.whats === c.whats && a.estado === "ativo"; }).length;
+    return '<div class="item-horario"><h3>' + escapar(c.nome) + "</h3>" +
+      '<div class="det">+' + c.whats + " · " + total + " horário(s) ativo(s)</div>" +
+      '<div class="item-acoes"><a class="btn ghost pequeno" target="_blank" rel="noopener" href="https://wa.me/' + c.whats + '">Chamar no WhatsApp</a></div></div>';
+  }).join("");
+}
+function desenharServicosPainel() {
+  $("painel-servicos").innerHTML = cfg.servicos.map(function (s, i) {
+    return '<div class="cartao" style="margin-bottom:12px"><h3 style="white-space:normal">Serviço ' + (i + 1) + "</h3>" +
+      '<label class="rot">Nome</label><input class="campo" data-serv-nome="' + i + '" value="' + escapar(s.nome) + '">' +
+      '<label class="rot">Descrição</label><input class="campo" data-serv-desc="' + i + '" value="' + escapar(s.desc || "") + '">' +
+      '<label class="rot">Preço (R$)</label><input class="campo" data-serv-preco="' + i + '" inputmode="decimal" value="' + s.preco + '">' +
+      '<label class="rot">Duração (minutos)</label><input class="campo" data-serv-duracao="' + i + '" inputmode="numeric" value="' + s.duracao + '"></div>';
+  }).join("");
+}
+function avisoPainel(texto) {
+  var el = $("painel-salvo");
+  el.textContent = texto; el.style.display = "block";
+  setTimeout(function () { el.style.display = "none"; }, 3500);
+}
+$("btn-salvar-servicos").addEventListener("click", function () {
+  cfg.servicos.forEach(function (s, i) {
+    s.nome = document.querySelector('[data-serv-nome="' + i + '"]').value.trim() || s.nome;
+    s.desc = document.querySelector('[data-serv-desc="' + i + '"]').value.trim();
+    var preco = parseFloat(String(document.querySelector('[data-serv-preco="' + i + '"]').value).replace(",", "."));
+    if (preco > 0) s.preco = Math.round(preco * 100) / 100;
+    var dur = parseInt(document.querySelector('[data-serv-duracao="' + i + '"]').value, 10);
+    if (dur >= 10 && dur <= 240) s.duracao = dur;
+  });
+  gravar("phenix_cfg", cfg);
+  desenharInicio();
+  avisoPainel("Serviços salvos. Os novos preços já valem no aplicativo.");
+});
+$("btn-salvar-pix").addEventListener("click", function () {
+  var novo = $("painel-pix").value.trim();
+  if (novo.length < 20) return avisoPainel("Confira o código Pix: ele parece curto demais.");
+  cfg.pix = novo;
+  gravar("phenix_cfg", cfg);
+  $("painel-pix-qr").innerHTML = blocoPixHTML(cfg.servicos[0].preco);
+  ligarCopiarPix();
+  avisoPainel("Código Pix salvo. O QR Code já mostra o novo código.");
+});
+$("btn-salvar-config").addEventListener("click", function () {
+  cfg.dono = $("cfg-dono").value.trim() || cfg.dono;
+  var whats = soDigitos($("cfg-whats").value);
+  if (whats.length >= 12) cfg.whats = whats;
+  cfg.endereco = $("cfg-endereco").value.trim() || cfg.endereco;
+  if ($("cfg-abre").value) cfg.abre = $("cfg-abre").value;
+  if ($("cfg-fecha").value) cfg.fecha = $("cfg-fecha").value;
+  var novoPin = soDigitos($("cfg-pin-novo").value);
+  if (novoPin) {
+    if (novoPin.length !== 6) return avisoPainel("O novo PIN precisa ter exatamente 6 números.");
+    pinDono = novoPin; gravar("phenix_pin_dono", pinDono);
+    $("cfg-pin-novo").value = "";
+  }
+  gravar("phenix_cfg", cfg);
+  desenharInicio();
+  avisoPainel("Configurações salvas neste celular.");
+});
+
+var conviteInstalar = null;
+window.addEventListener("beforeinstallprompt", function (e) {
+  e.preventDefault();
+  conviteInstalar = e;
+});
+window.addEventListener("appinstalled", function () {
+  conviteInstalar = null;
+  $("instalar-estado").textContent = "Aplicativo baixado. O ícone da Phênix já está na tela inicial.";
+});
+function jaInstalado() {
+  return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+}
+function abrirFolha() {
+  var ua = navigator.userAgent || "";
+  var iphone = /iphone|ipad|ipod/i.test(ua);
+  var android = /android/i.test(ua);
+  $("instalar-android").style.display = iphone ? "none" : "block";
+  $("instalar-iphone").style.display = iphone ? "block" : (android ? "none" : "block");
+  $("btn-instalar-agora").style.display = conviteInstalar ? "flex" : "none";
+  $("btn-abrir-chrome").style.display = (android && !iphone) ? "flex" : "none";
+  $("instalar-estado").textContent = jaInstalado()
+    ? "Você já está usando o aplicativo baixado. Para baixar em outro celular, copie o link."
+    : (iphone ? "No iPhone não tem botão automático: siga os 4 passos abaixo no Safari."
+      : (conviteInstalar ? "Toque em Baixar agora e confirme." : "Se o download não abrir aqui, use o botão do Chrome ou copie o link."));
+  $("copiar-estado").textContent = "";
+  $("folha-fundo").classList.add("aberta");
+  $("folha-instalar").classList.add("aberta");
+}
+function fecharFolha() {
+  $("folha-fundo").classList.remove("aberta");
+  $("folha-instalar").classList.remove("aberta");
+}
+function pedirInstalar() {
+  if (conviteInstalar && !jaInstalado()) {
+    conviteInstalar.prompt();
+    conviteInstalar.userChoice.then(function () { conviteInstalar = null; fecharFolha(); });
+  } else {
+    abrirFolha();
+  }
+}
+function copiarLink() {
+  var link = "https://barbearia-phenix.vercel.app";
+  function feito() { $("copiar-estado").textContent = "Link copiado: " + link; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(link).then(feito).catch(function () { copiarReserva(); });
+  } else {
+    copiarReserva();
+  }
+  function copiarReserva() {
+    var campo = document.createElement("textarea");
+    campo.value = link;
+    campo.style.position = "fixed";
+    campo.style.opacity = "0";
+    document.body.appendChild(campo);
+    campo.select();
+    try { document.execCommand("copy"); feito(); }
+    catch (e) { $("copiar-estado").textContent = link; }
+    document.body.removeChild(campo);
+  }
+}
+$("btn-instalar-topo").addEventListener("click", pedirInstalar);
+$("btn-instalar-frente").addEventListener("click", pedirInstalar);
+$("btn-instalar-agora").addEventListener("click", pedirInstalar);
+$("btn-copiar-link").addEventListener("click", copiarLink);
+$("btn-fechar-folha").addEventListener("click", fecharFolha);
+$("folha-fundo").addEventListener("click", fecharFolha);
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+
+desenharInicio();
+irPara(location.hash.replace("#", "") || "inicio");
+setTimeout(function () { $("splash").classList.add("sai"); }, 1300);
+setTimeout(function () { $("splash").style.display = "none"; }, 2000);
+</script>
+</body>
+</html>
