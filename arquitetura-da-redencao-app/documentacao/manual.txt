@@ -1,0 +1,7 @@
+A ARQUITETURA DA REDENÇÃO — APLICATIVO
+Pastor André Luiz Ridrs
+
+Cliente: baixar aplicativo, entrar com nome+WhatsApp+PIN 6, ver capítulos, amostra, favoritos, progresso, comprar Hotmart/Pix/cartão calculado, WhatsApp 98 98706-7536.
+Proprietário: Painel com PIN 6, leitores/pedidos locais, preço e Pix editáveis.
+Mercado Pago: cartão calculado até 4x com taxas do cliente; ativar com link/token de produção do proprietário.
+Limite: dados locais no aparelho, sem sincronização entre celulares.
