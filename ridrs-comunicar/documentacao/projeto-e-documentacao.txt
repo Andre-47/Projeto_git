@@ -1,35 +1,47 @@
-PROJETO E DOCUMENTACAO COMPLETA
-RIDRS COMUNICAR - REVISAO E DIAGRAMACAO
+PROJETO E DOCUMENTAÇÃO COMPLETA
+RIDRS COMUNICAR — REVISÃO E DIAGRAMAÇÃO DE LIVROS
 
-Responsavel: Andre Luiz Ridrs - Ridrs Comunicar, Producoes e Comunicacao
-Data: 25/12/2026
+Responsável: André Luiz Ridrs — Ridrs Comunicar, Produções & Comunicação
+Revisão completa: 25/12/2026
 
-1. O QUE E
-Site de vendas de revisao e diagramacao de livros e e-books, com analise gratuita de 3 paginas.
-Duas frentes da Ridrs no LinkedIn: 1) revisao/diagramacao; 2) acoes publicitarias (banco de vozes, locucao, spots, cantores e DJ).
+1. O QUE É
+Aplicativo/site de vendas de revisão e diagramação de livro físico e e-book, com análise gratuita de 3 páginas. Instalável no celular (Android/iPhone) pelo botão Baixar aplicativo.
+Duas frentes da Ridrs no LinkedIn: 1) revisão/diagramação; 2) ações publicitárias (banco de vozes, locução, spots, cantores e DJ).
 
 2. OFERTA PUBLICADA
-Promocao para quem quer qualidade e garantia de otimo servico.
-Essencial R$ 449; Completo R$ 899; Autor R$ 1.349.
-Analise gratuita de 3 paginas. Pagamento proposto: 50% para iniciar e 50% na entrega. Prazo medio 7 a 15 dias conforme paginas e estado do texto. Sem promessa de vendas.
+Promoção para quem quer qualidade e garantia de ótimo serviço. Sem de/por e sem prazo na página.
+Essencial R$ 449 (até 100 páginas, capa simples, PDF final)
+Completo R$ 899 (até 172 páginas, diagramação, capa, sumário, PDF Hotmart e gráfica)
+Autor R$ 1.349 (tudo do Completo, página de vendas, textos de divulgação)
+Análise gratuita de 3 páginas. Pagamento: 50% para iniciar e 50% na entrega. Prazo médio 7 a 15 dias conforme páginas e estado do texto. Sem promessa de vendas.
 
-3. COMO USAR
-Site: https://ridrscomunicar.vercel.app
+3. COMO USAR / BAIXAR
+Site/aplicativo: https://ridrscomunicar.vercel.app
+Baixar: botão Baixar aplicativo na página. Android pelo Chrome (Instalar aplicativo); iPhone pelo Safari (Compartilhar > Adicionar à Tela de Início).
 WhatsApp: 98 98706-7536
-Analise gratuita: https://wa.me/5598987067536?text=Quero%20a%20an%C3%A1lise%20gratuita%20de%203%20p%C3%A1ginas%20do%20meu%20e-book
+Análise gratuita: https://wa.me/5598987067536?text=Quero%20a%20an%C3%A1lise%20gratuita%20de%203%20p%C3%A1ginas%20do%20meu%20livro
 LinkedIn: https://br.linkedin.com/in/andre-ridrs-84211a216
+CRM interno: crm-pagina-de-venda-e-book (leads, robô, agenda, LGPD) — link público do Space aguardando ativação pelo André.
 
-4. PAGAMENTO - ESTADO REAL
-Fechamento pelo WhatsApp, 50% inicio e 50% entrega. Pix/cartao conforme combinado com o cliente; cartao real depende de link/token Mercado Pago do proprietario.
+4. PAGAMENTO — ESTADO REAL
+Fechamento pelo WhatsApp, 50% início e 50% entrega. Pix/cartão conforme combinado; cartão real depende de link/token Mercado Pago do proprietário. Nenhum link inventado.
 
-5. LINKS E CODIGO
+5. LINKS E CÓDIGO
 Site: https://ridrscomunicar.vercel.app
 GitHub: https://github.com/Andre-47/Projeto_git/tree/main/ridrs-comunicar
 
 6. GOOGLE / SEO
-Propriedade verificada no Google Search Console em 23/12/2026; sitemap processado (1 pagina). Em 24/12/2026 constava rastreada mas nao indexada; solicitacao recusada por cota diaria. Nao remover arquivo de verificacao do Google. Sem promessa de posicao.
+Propriedade verificada no Google Search Console em 23/12/2026; sitemap processado (1 página). Em 24/12/2026 constava rastreada mas não indexada; solicitação recusada por cota diária. Não remover arquivo de verificação do Google. Sem promessa de posição.
+Revisão 25/12/2026: título/descrição/canonical/Open Graph/Twitter/dados estruturados conferidos e completados.
 
-7. PENDENCIAS
-- Confirmar indexacao no Google.
-- Aguardar respostas de autores/iniciantes abordados; avisar so contato real.
-- Parceiros graficas/editoras so com sim do Andre. UICLAP nao abordar.
+7. REVISÃO DE 25/12/2026
+Certo: preços R$ 449/R$ 899/R$ 1.349, análise gratuita de 3 páginas, WhatsApp, condições 50/50 e prazo 7 a 15 dias, sem promessa de vendas, sem marca de terceiros.
+Corrigido: botão Baixar aplicativo (não existia), manifest/ícones/service worker, botão WhatsApp em cada pacote, perguntas frequentes, Open Graph completo e dados estruturados, documentação com acentos.
+Pendente publicar nova versão na Vercel (pacote pronto, aguardando André).
+
+8. PENDÊNCIAS
+- Publicar revisão na Vercel e conferir ao vivo.
+- Confirmar indexação no Google.
+- Ativar link público do CRM se André quiser.
+- Aguardar respostas de autores/iniciantes abordados; avisar só contato real.
+- Parceiros gráficas/editoras só com sim do André. UICLAP não abordar.
