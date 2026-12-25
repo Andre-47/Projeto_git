@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ridrscomunicar.vercel.app/sitemap.xml
