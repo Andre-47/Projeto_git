@@ -4,7 +4,7 @@
 <link rel="canonical" href="https://arquitetura-da-redencao-app.vercel.app/">
 <meta property="og:title" content="A Arquitetura da Redenção"><meta property="og:description" content="Graça que nivela. Amor que ancora. Comunhão que vence o isolamento."><meta property="og:image" content="capa.jpg"><meta property="og:type" content="book">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#0b2a5b">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"A Arquitetura da Redenção","author":{"@type":"Person","name":"Pastor André Luiz Ridrs"},"inLanguage":"pt-BR","offers":{"@type":"Offer","price":"29.90","priceCurrency":"BRL","url":"https://pay.hotmart.com/K108993635O"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"A Arquitetura da Redenção","author":{"@type":"Person","name":"Pastor André Luiz Ridrs"},"inLanguage":"pt-BR","offers":{"@type":"Offer","price":"49.90","priceCurrency":"BRL","url":"https://pay.hotmart.com/K108993635O"}}</script>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#071a38;color:#fff}header{position:sticky;top:0;background:#0b2a5b;padding:12px;display:flex;justify-content:space-between;align-items:center;z-index:9}
 button,.btn{background:#d4af37;color:#071a38;border:0;padding:13px 18px;border-radius:12px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;margin:6px 4px}
@@ -16,10 +16,11 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#0b2a5b;display:flex;justi
 <header><b>A Arquitetura da Redenção</b><button onclick="baixar()">Baixar aplicativo</button></header>
 <main>
 <section id="inicio" class="on"><div class="hero"><img src="capa.jpg" alt="Capa azul de A Arquitetura da Redenção"><h1>A Arquitetura da Redenção</h1><p><b>Pastor André Luiz Ridrs</b></p><p>Graça que nivela. Amor que ancora. Comunhão que vence o isolamento.</p>
-<div class="card"><h2>Kit Completo</h2><p>Livro + Guia de Estudos — 12 encontros</p><p class="price" id="preco">R$ 29,90</p>
+<div class="card"><h2>A Arquitetura da Redenção</h2><p>Livro + Guia de Estudos — 12 encontros</p><p class="price" id="preco">R$ 49,90</p><p><small>Preço do livro/aplicativo: R$ 49,90. Kit digital na Hotmart: R$ 29,90.</small></p>
 <a class="btn" href="https://pay.hotmart.com/K108993635O" target="_blank" rel="noopener">Comprar na Hotmart</a>
 <button onclick="show('comprar')">Comprar com Pix</button><button class="ghost" onclick="show('capitulos')">Ver capítulos</button>
 <p><a class="btn ghost" href="amostra-capitulo-1.pdf" target="_blank">Amostra — Capítulo 1</a></p></div>
+<div class="card"><img src="capa-poder.jpg" alt="Capa de O Poder da Comunicação Hoje" style="width:min(260px,80vw);border-radius:14px"><h2>O Poder da Comunicação Hoje</h2><p>Fale com clareza. Convença com verdade. Venda sem perder a alma.</p><p><b>André Luiz Ridrs</b></p><p class="price">R$ 49,90</p><button onclick="show('comprar')">Comprar com Pix ou cartão</button><a class="btn" href="https://wa.me/5598987067536?text=Quero%20O%20Poder%20da%20Comunica%C3%A7%C3%A3o%20Hoje%20R%24%2049%2C90" target="_blank">WhatsApp</a></div>
 <button onclick="baixar()">Baixar aplicativo</button><p><small>Android: Baixar aplicativo / Instalar. iPhone: abrir no Safari, Compartilhar, Adicionar à Tela de Início, Adicionar.</small></p>
 <p><a class="btn" href="https://wa.me/5598987067536?text=Quero%20o%20Kit%20Completo%20A%20Arquitetura%20da%20Reden%C3%A7%C3%A3o" target="_blank">WhatsApp 98 98706-7536</a></p></div></section>
 
@@ -27,11 +28,11 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#0b2a5b;display:flex;justi
 
 <section id="biblioteca"><h2>Minha biblioteca</h2><div class="card" id="bib"></div><div class="card"><h3>Progresso</h3><p id="prog"></p></div></section>
 
-<section id="comprar"><h2>Comprar</h2><div class="card"><h3>Pix — R$ 29,90</h3><p>Copie o código, digite <b>R$ 29,90</b>, confira o recebedor <b>Andre Luis Ridrs da Paz e Silva</b> e envie o comprovante no WhatsApp.</p>
+<section id="comprar"><h2>Comprar</h2><div class="card"><h3>Pix — R$ 49,90 por livro</h3><p>A Arquitetura da Redenção: <b>R$ 49,90</b> · O Poder da Comunicação Hoje: <b>R$ 49,90</b></p><p>Copie o código, digite <b>R$ 49,90</b>, confira o recebedor <b>Andre Luis Ridrs da Paz e Silva</b> e envie o comprovante no WhatsApp.</p>
 <textarea id="pix" readonly></textarea><button onclick="copiarPix()">Copiar código Pix</button>
-<a class="btn" href="https://wa.me/5598987067536?text=Segue%20o%20comprovante%20do%20Kit%20Completo%20R%24%2029%2C90" target="_blank">Enviar comprovante</a></div>
-<div class="card"><h3>Cartão de crédito — todos os cartões nacionais</h3><p>Taxas por conta do cliente:</p><p>1x de R$ 31,47 — total R$ 31,47<br>2x de R$ 16,14 — total R$ 32,28<br>3x de R$ 11,00 — total R$ 32,99<br>4x de R$ 8,43 — total R$ 33,72</p>
-<p><small>Pagamento no cartão é ativado com o link de pagamento do proprietário. Enquanto isso, compre na Hotmart ou no Pix.</small></p>
+<a class="btn" href="https://wa.me/5598987067536?text=Segue%20o%20comprovante%20do%20livro%20R%24%2049%2C90" target="_blank">Enviar comprovante</a></div>
+<div class="card"><h3>Cartão de crédito — todos os cartões nacionais</h3><p>Taxas por conta do cliente:</p><p>1x de R$ 52,52 — total R$ 52,52<br>2x de R$ 26,98 — total R$ 53,95<br>3x de R$ 18,40 — total R$ 55,20<br>4x de R$ 14,12 — total R$ 56,49</p>
+<p><small>Link de pagamento no cartão enviado no WhatsApp após o pedido. Kit digital A Arquitetura da Redenção na Hotmart: R$ 29,90.</small></p>
 <a class="btn" href="https://pay.hotmart.com/K108993635O" target="_blank">Comprar na Hotmart</a></div></section>
 
 <section id="conta"><h2>Minha conta</h2><div class="card" id="loginBox"><input id="nome" placeholder="Seu nome"><input id="whats" placeholder="Seu WhatsApp" inputmode="tel"><input id="pin" placeholder="PIN de 6 números" maxlength="6" inputmode="numeric"><button onclick="entrar()">Entrar / Criar conta</button><p><small>Na primeira vez o PIN é criado. Depois, use o mesmo PIN neste aparelho.</small></p></div>
@@ -39,14 +40,14 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#0b2a5b;display:flex;justi
 
 <section id="painel"><h2>Painel do proprietário</h2><div class="card" id="painelBox"><input id="pinDono" placeholder="PIN do proprietário — 6 números" maxlength="6" inputmode="numeric"><button onclick="abrirPainel()">Abrir painel</button></div>
 <div class="card" id="painelDados" style="display:none"><h3>Leitores e pedidos neste aparelho</h3><div id="dados"></div>
-<label>Preço do Kit (R$)</label><input id="cfgPreco"><label>Código Pix</label><textarea id="cfgPix"></textarea><button onclick="salvarCfg()">Salvar</button></div></section>
+<label>Preço do livro (R$)</label><input id="cfgPreco"><label>Código Pix</label><textarea id="cfgPix"></textarea><button onclick="salvarCfg()">Salvar</button></div></section>
 </main>
 <nav><button onclick="show('inicio')">Início</button><button onclick="show('capitulos')">Capítulos</button><button onclick="show('biblioteca')">Biblioteca</button><button onclick="show('comprar')">Comprar</button><button onclick="show('conta')">Conta</button><button onclick="show('painel')">Painel</button></nav>
 <script>
 var PIX_PADRAO="00020101021126360014BR.GOV.BCB.PIX0114+55989870675365204000053039865802BR5925Andre Luis Ridrs da Paz e6009SAO PAULO62080504daqr630452BD";
 function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
 function set(k,v){localStorage.setItem(k,JSON.stringify(v))}
-var cfg=get('arq_cfg',{preco:'29,90',pix:PIX_PADRAO});
+var cfg=get('arq_cfg',{preco:'49,90',pix:PIX_PADRAO});
 function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');window.scrollTo(0,0);render()}
 function caps(){var l=document.getElementById('lista');l.innerHTML='';var fav=get('arq_fav',[]),lidos=get('arq_lidos',[]);
 for(var i=1;i<=12;i++){(function(n){var d=document.createElement('div');d.className='ch';
@@ -68,7 +69,7 @@ var pedidos=get('arq_pedidos',[]);pedidos.push({nome:nome,whats:whats,item:'Kit 
 alert('Bem-vindo, '+nome+'!');render()}
 var nomeEl=document.getElementById('nome'),whatsEl=document.getElementById('whats'),pinEl=document.getElementById('pin');
 function sair(){localStorage.removeItem('arq_user');render()}
-function copiarPix(){navigator.clipboard.writeText(document.getElementById('pix').value);alert('Código Pix copiado. Digite R$ 29,90 e confira o recebedor.')}
+function copiarPix(){navigator.clipboard.writeText(document.getElementById('pix').value);alert('Código Pix copiado. Digite R$ 49,90 e confira o recebedor.')}
 function abrirPainel(){var pin=document.getElementById('pinDono').value.trim();if(!/^\d{6}$/.test(pin)){alert('PIN de 6 números.');return}
 var salvo=localStorage.getItem('arq_pin_dono');if(!salvo){localStorage.setItem('arq_pin_dono',pin);alert('PIN do proprietário criado neste aparelho.')}
 else if(salvo!==pin){alert('PIN incorreto.');return}
@@ -76,7 +77,7 @@ document.getElementById('painelDados').style.display='block';
 var users=Object.values(get('arq_users',{})),pedidos=get('arq_pedidos',[]);
 document.getElementById('dados').innerHTML='<p>Leitores: '+users.length+'</p>'+users.map(u=>'<p>'+u.nome+' — '+u.whats+'</p>').join('')+'<p>Pedidos/interesses: '+pedidos.length+'</p>'+pedidos.map(p=>'<p>'+p.data+' — '+p.nome+' — '+p.item+' — R$ '+p.valor+'</p>').join('');
 document.getElementById('cfgPreco').value=cfg.preco;document.getElementById('cfgPix').value=cfg.pix;}
-function salvarCfg(){cfg.preco=document.getElementById('cfgPreco').value.trim()||'29,90';cfg.pix=document.getElementById('cfgPix').value.trim()||PIX_PADRAO;set('arq_cfg',cfg);alert('Salvo neste aparelho.');render()}
+function salvarCfg(){cfg.preco=document.getElementById('cfgPreco').value.trim()||'49,90';cfg.pix=document.getElementById('cfgPix').value.trim()||PIX_PADRAO;set('arq_cfg',cfg);alert('Salvo neste aparelho.');render()}
 var deferred=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
 function baixar(){if(deferred){deferred.prompt();return}
 var ios=/iphone|ipad/i.test(navigator.userAgent);

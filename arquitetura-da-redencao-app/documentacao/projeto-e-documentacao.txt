@@ -7,14 +7,14 @@ Data: 25/12/2026
 1. O QUE E
 Aplicativo web instalavel (PWA) do livro A Arquitetura da Redencao.
 Frase: Graca que nivela. Amor que ancora. Comunhao que vence o isolamento.
-Kit Completo (livro + Guia de Estudos de 12 encontros): R$ 29,90.
+A Arquitetura da Redencao: R$ 49,90. O Poder da Comunicacao Hoje: R$ 49,90. Kit digital na Hotmart: R$ 29,90.
 
 2. FUNCOES
 - Inicio com capa azul, autor e oferta.
 - Login do cliente: nome + WhatsApp + PIN de 6 numeros, sessao salva no aparelho.
 - Capitulos 1 a 12, amostra do Capitulo 1 em PDF, Guia de 12 encontros.
 - Minha biblioteca: favoritos, marcar lido e progresso.
-- Comprar: Hotmart, Pix copia e cola e cartao cartão de crédito calculado.
+- Comprar: Hotmart, Pix copia e cola e cartao de credito - todos os cartoes nacionais, calculado.
 - WhatsApp: 98 98706-7536.
 - Painel do proprietario com PIN: leitores e pedidos locais, preco e codigo Pix editaveis.
 - Botao Baixar aplicativo sempre visivel, com instrucoes Android e iPhone.
@@ -26,13 +26,13 @@ Nao precisa baixar para usar: abre pelo link.
 
 4. PAGAMENTO - ESTADO REAL
 Hotmart (oficial): https://pay.hotmart.com/K108993635O
-Pix: codigo copia e cola do Andre ja aplicado no aplicativo. Cliente digita R$ 29,90, confere o recebedor Andre Luis Ridrs da Paz e Silva e envia o comprovante no WhatsApp 98 98706-7536. Confirmacao manual.
-Cartao cartão de crédito calculado, taxas do cliente: 1x R$ 31,47; 2x R$ 16,14 (total R$ 32,28); 3x R$ 11,00 (total R$ 32,99); 4x R$ 8,43 (total R$ 33,72).
-Cartao real ainda NAO ativo: falta link/token de producao cartão de crédito do proprietario. Nenhum link de cartao foi inventado.
+Pix: codigo copia e cola do Andre ja aplicado no aplicativo. Cliente digita R$ 49,90 por livro, confere o recebedor Andre Luis Ridrs da Paz e Silva e envia o comprovante no WhatsApp 98 98706-7536. Confirmacao manual.
+Cartao cartão de crédito calculado, taxas do cliente: 1x R$ 52,52; 2x R$ 26,98 (total R$ 53,95); 3x R$ 18,40 (total R$ 55,20); 4x R$ 14,12 (total R$ 56,49), por livro de R$ 49,90.
+Cartao real ainda NAO ativo: falta link de pagamento do proprietario, enviado no WhatsApp. Nenhum link de cartao foi inventado.
 
 5. LINKS E CODIGO
 GitHub: https://github.com/Andre-47/Projeto_git/tree/main/arquitetura-da-redencao-app
-Publicacao Vercel: pendente de login/publicacao do proprietario (projeto arquitetura-da-redencao-app). Nao afirmar no ar antes de conferir.
+Publicacao Vercel: https://arquitetura-da-redencao-app.vercel.app (atualizacao de preco pendente de republicacao).
 Pacote: arquitetura-app.zip
 
 6. GOOGLE / SEO
