@@ -1,5 +1,7 @@
 PROJETO E DOCUMENTAÇÃO COMPLETA
-RIDRS COMUNICAR — REVISÃO E DIAGRAMAÇÃO DE LIVROS
+OBRA PRIMA — REVISÃO E DIAGRAMAÇÃO DE LIVROS
+Seu livro revisado, diagramado e pronto para publicar.
+Palavra lapidada. Obra valorizada. Autor respeitado.
 
 Responsável: André Luiz Ridrs — Ridrs Comunicar, Produções & Comunicação
 Revisão completa: 25/12/2026
@@ -55,3 +57,7 @@ Completo R$ 899: 1x R$ 946,12; 2x R$ 486,00; 3x R$ 331,49; 4x R$ 254,44, total R
 Autor R$ 1.349: 1x R$ 1.419,70; 2x R$ 729,27; 3x R$ 497,42; 4x R$ 381,81, total R$ 1.527,23.
 Cartão real ainda não ativo: ativa com link/token de produção cartão de crédito da conta recebedora, enviado no WhatsApp após fechamento. Nenhum link inventado.
 Publicação desta revisão aprovada por André; pacote pronto para publicar em https://ridrscomunicar.vercel.app
+
+
+ATUALIZAÇÃO OBRA PRIMA (25/12/2026)
+Nome do aplicativo: OBRA PRIMA, sem Ridrs no nome do app. Layout centralizado premium. Slogan de efeito: Seu livro revisado, diagramado e pronto para publicar. Palavra lapidada. Obra valorizada. Autor respeitado. Mantidos preços R$ 449/R$ 899/R$ 1.349, análise gratuita de 3 páginas, WhatsApp, Pix e cartão de crédito — todos os cartões nacionais.
